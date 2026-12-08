@@ -65,7 +65,7 @@ function cls(val, type, fid) {
 }
 
 // Sort by stars ascending (default)
-const sorted = [...SYSTEMS].sort((a, b) => (a.stars || 0) - (b.stars || 0));
+const sorted = [...SYSTEMS].sort((a, b) => (b.stars || 0) - (a.stars || 0));
 
 let html = '';
 for (const sys of sorted) {
