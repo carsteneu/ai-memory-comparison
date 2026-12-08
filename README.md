@@ -25,7 +25,7 @@ A feature-level comparison of memory systems for AI coding agents. 87 systems co
 
 ## Quick start
 
-- **Browse the table:** [carsteneu.github.io/ai-memory-comparison](https://carsteneu.github.io/ai-memory-comparison/) — sortable, filterable, underdogs first
+- **Browse the table:** [carsteneu.github.io/ai-memory-comparison](https://carsteneu.github.io/ai-memory-comparison/) — sortable, filterable, most stars first
 - **Read the evidence:** `evidence/` directory, one file per system, citations to specific source lines
 - **Contribute:** See [CONTRIBUTING.md](CONTRIBUTING.md)
 

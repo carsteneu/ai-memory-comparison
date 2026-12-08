@@ -58,7 +58,7 @@ for (const s of SYSTEMS) {
   s.coverage = Math.round(hits / allBool.length * 100);
 }
 
-const filtered = SYSTEMS.slice().sort((a, b) => (a.stars || 0) - (b.stars || 0));
+const filtered = SYSTEMS.slice().sort((a, b) => (b.stars || 0) - (a.stars || 0));
 
 const bestVals = {};
 for (const x of features) {
