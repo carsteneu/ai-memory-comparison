@@ -58,6 +58,7 @@
   thead th.sys-h { z-index: 3; }
   th.sortable { cursor: pointer; user-select: none; }
   th.sortable:hover { background: var(--hover); }
+  th.sortable .sort-idx { font-size: 0.65em; vertical-align: super; opacity: 0.8; margin-left: 1px; }
   tr:hover td.sys-c { background: var(--hover); }
   td.sys-c a { color: var(--accent); text-decoration: none; font-weight: 600; font-size: 0.95rem; }
   td.sys-c a:hover { text-decoration: underline; }
@@ -116,7 +117,7 @@
 <div class="legend">
   <span><strong>✅</strong> = has feature</span><span style="color:var(--muted)">—</span> = not documented &nbsp;|&nbsp;
   <span><strong style="color:var(--green)">green</strong> = best value in column</span>&nbsp;|&nbsp;
-  <span id="legendCount">87 systems</span> · sources linked · <a href="https://github.com/carsteneu/ai-memory-comparison">PR corrections welcome</a>
+  <span id="legendCount">87 systems</span> · sources linked · Shift+click headers for multi-sort · <a href="https://github.com/carsteneu/ai-memory-comparison">PR corrections welcome</a>
   <span style="flex-basis:100%">Benchmark scores are self-reported by the projects unless noted otherwise. Annotated values — (R@1)/(R@5) = retrieval recall, (sess)/(turn) = evaluation granularity, (rel.) = relative improvement over baseline — are not directly comparable with plain accuracy scores.</span>
 </div>
 <div class="wrap">
@@ -228,7 +229,7 @@
     return;
   }
 
-  var current = { section: null, arch: 'all', sortKey: 'stars', sortAsc: true, sortStep: 0 };
+  var current = { section: null, arch: 'all', sorts: [{ key: 'stars', asc: true, isDefault: true }] };
 
   // ── theme ──
   var dark = window.matchMedia('(prefers-color-scheme: dark)').matches;
@@ -275,11 +276,16 @@
 
     // thead
     function arrow(k) {
-      if (current.sortKey !== k || current.sortStep === 0) return '';
-      return current.sortAsc ? ' ▲' : ' ▼';
+      for (var i = 0; i < current.sorts.length; i++) {
+        var entry = current.sorts[i];
+        if (entry.key !== k) continue;
+        if (entry.isDefault) return '';
+        return (entry.asc ? ' ▲' : ' ▼') + (current.sorts.length > 1 ? '<span class="sort-idx">' + (i + 1) + '</span>' : '');
+      }
+      return '';
     }
     var theadRows = [];
-    var secRow = '<tr><th class="sys-h sortable" data-key="name">System' + arrow('name') + '</th><th class="cmp-h" rowspan="2">Compare</th><th class="desc-h" rowspan="2">Description</th>';
+    var secRow = '<tr><th class="sys-h sortable" data-key="name" title="Click to sort; Shift+click to add secondary sort">System' + arrow('name') + '</th><th class="cmp-h" rowspan="2">Compare</th><th class="desc-h" rowspan="2">Description</th>';
     var curSec = null, secSpan = 0, spans = [];
     for (var i = 0; i < features.length; i++) {
       if (features[i].glabel !== curSec) {
@@ -298,7 +304,7 @@
     for (var j = 0; j < features.length; j++) {
       var fid = features[j].f.id;
       var isSortable = fid !== 'stars';
-      featRow += '<th class="feat' + (isSortable ? ' sortable' : '') + '"' + (isSortable ? ' data-key="' + fid + '"' : '') + '>' + features[j].f.label + arrow(fid) + '</th>';
+      featRow += '<th class="feat' + (isSortable ? ' sortable' : '') + '"' + (isSortable ? ' data-key="' + fid + '" title="Click to sort; Shift+click to add secondary sort"' : '') + '>' + features[j].f.label + arrow(fid) + '</th>';
     }
     featRow += '</tr>';
     theadRows.push(featRow);
@@ -362,7 +368,7 @@
     if (r1) document.documentElement.style.setProperty('--row1-h', r1.getBoundingClientRect().height + 'px');
   }
 
-  function cmpVal(a, b, key, asc) {
+  function cmpSingle(a, b, key, asc) {
     function score(v) {
       if (v === true) return 2;
       if (v === false) return 0;
@@ -376,42 +382,73 @@
     if (typeof sa === 'number' && typeof sb === 'number') r = sa - sb;
     else if (typeof sa === 'string' && typeof sb === 'string') r = sa.localeCompare(sb);
     else r = String(sa).localeCompare(String(sb));
-    if (r === 0) r = (a.stars || 0) - (b.stars || 0);
     return asc ? r : -r;
+  }
+
+  function cmpMulti(a, b) {
+    for (var i = 0; i < current.sorts.length; i++) {
+      var s = current.sorts[i];
+      var r = cmpSingle(a, b, s.key, s.asc);
+      if (r !== 0) return r;
+    }
+    var last = current.sorts[current.sorts.length - 1];
+    var sr = (a.stars || 0) - (b.stars || 0);
+    return (last && !last.asc) ? -sr : sr;
   }
 
   function filter() {
     var filtered = SYSTEMS.slice();
     if (current.arch === 'local') filtered = filtered.filter(function(s) { return s.offline === true; });
     if (current.arch === 'binary') filtered = filtered.filter(function(s) { return s.singleBinary === true; });
-    filtered.sort(function(a, b) { return cmpVal(a, b, current.sortKey, current.sortAsc); });
+    filtered.sort(cmpMulti);
     render(filtered);
+  }
+
+  function syncSortBtn() {
+    var isAscStars = current.sorts.length === 1 && current.sorts[0].key === 'stars' && current.sorts[0].asc;
+    document.getElementById('btnSort').textContent = isAscStars ? '↑ Fewest first' : '↓ Most stars';
   }
 
   // ── sort toggle (button = stars shortcut) ──
   window.toggleSort = function() {
-    if (current.sortKey === 'stars') current.sortAsc = !current.sortAsc;
-    else { current.sortKey = 'stars'; current.sortAsc = false; }
-    current.sortStep = current.sortAsc ? 2 : 1;
-    document.getElementById('btnSort').textContent = current.sortAsc ? '↑ Fewest first' : '↓ Most stars';
+    if (current.sorts.length === 1 && current.sorts[0].key === 'stars') {
+      current.sorts = [{ key: 'stars', asc: !current.sorts[0].asc, isDefault: false }];
+    } else {
+      current.sorts = [{ key: 'stars', asc: false, isDefault: false }];
+    }
+    syncSortBtn();
     filter();
   };
 
-  // ── click-to-sort on any header: 3-state cycle (desc → asc → reset) ──
+  // ── click-to-sort on any header: 3-state cycle (desc → asc → reset); Shift+click for multi-sort ──
   document.getElementById('thead').addEventListener('click', function(e) {
     var th = e.target.closest('th.sortable');
     if (!th) return;
     var key = th.getAttribute('data-key');
     if (!key) return;
-    if (current.sortKey === key) {
-      current.sortStep = (current.sortStep || 0) + 1;
-      if (current.sortStep === 1) current.sortAsc = false;
-      else if (current.sortStep === 2) current.sortAsc = true;
-      else { current.sortKey = 'stars'; current.sortAsc = true; current.sortStep = 0; }
+    if (e.shiftKey) {
+      if (current.sorts.length === 1 && current.sorts[0].isDefault) current.sorts = [];
+      var idx = -1;
+      for (var i = 0; i < current.sorts.length; i++) {
+        if (current.sorts[i].key === key) { idx = i; break; }
+      }
+      if (idx === -1) {
+        current.sorts.push({ key: key, asc: false, isDefault: false });
+      } else if (!current.sorts[idx].asc) {
+        current.sorts[idx].asc = true;
+      } else {
+        current.sorts.splice(idx, 1);
+        if (current.sorts.length === 0) current.sorts = [{ key: 'stars', asc: true, isDefault: true }];
+      }
     } else {
-      current.sortKey = key; current.sortAsc = false; current.sortStep = 1;
+      if (current.sorts.length === 1 && !current.sorts[0].isDefault && current.sorts[0].key === key) {
+        if (!current.sorts[0].asc) current.sorts[0].asc = true;
+        else current.sorts = [{ key: 'stars', asc: true, isDefault: true }];
+      } else {
+        current.sorts = [{ key: key, asc: false, isDefault: false }];
+      }
     }
-    document.getElementById('btnSort').textContent = (current.sortKey === 'stars' && current.sortAsc) ? '↑ Fewest first' : '↓ Most stars';
+    syncSortBtn();
     filter();
   });
 
