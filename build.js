@@ -74,11 +74,10 @@ for (const g of groups) secRow += `<th class="sec" colspan="${g.span}">${escapeH
 secRow += '</tr>';
 theadParts.push(secRow);
 
-let featRow = `<tr><th class="sys-h">${filtered.length} systems</th>`;
+let featRow = `<tr><th class="sys-h sortable" data-key="name">${filtered.length} systems</th>`;
 for (const x of features) {
   const fid = x.f.id;
-  const isSortable = fid !== 'stars';
-  featRow += `<th class="feat${isSortable ? ' sortable' : ''}"${isSortable ? ` data-key="${fid}"` : ''}>${escapeHtml(x.f.label)}</th>`;
+  featRow += `<th class="feat sortable" data-key="${fid}">${escapeHtml(x.f.label)}</th>`;
 }
 featRow += '</tr>';
 theadParts.push(featRow);
