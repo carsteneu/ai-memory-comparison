@@ -54,7 +54,27 @@
   th.sys-h { background: var(--section); }
   td.sys-c { background: var(--bg); z-index: 1; }
   thead th { position: sticky; top: 0; z-index: 2; }
-  thead tr:last-child th { top: var(--row1-h, 32px); }
+  thead tr:nth-child(2) th { top: var(--row1-h, 32px); }
+  thead tr.filter-row th {
+    top: calc(var(--row1-h, 32px) + var(--row2-h, 28px));
+    background: var(--section); padding: 0.25rem 0.3rem; text-align: center;
+  }
+  thead tr.filter-row th.sys-h { padding: 0.25rem 0.45rem; }
+  .flt-txt {
+    width: 100%; min-width: 44px; padding: 0.2rem 0.35rem;
+    border: 1px solid var(--border); border-radius: 4px;
+    background: var(--bg); color: var(--fg); font-size: 0.72rem;
+  }
+  .flt-txt:focus { outline: 1px solid var(--accent); border-color: var(--accent); }
+  .flt-num { width: 52px; text-align: center; }
+  .flt-bool {
+    width: 26px; height: 22px; padding: 0; border: 1px solid var(--border);
+    border-radius: 4px; background: var(--bg); color: var(--muted);
+    font-size: 0.72rem; line-height: 1; cursor: pointer;
+  }
+  .flt-bool.flt-yes { background: var(--green-bg); color: var(--green); border-color: var(--green); font-weight: 700; }
+  .flt-bool.flt-no { background: var(--red-bg); color: var(--red); border-color: var(--red); font-weight: 700; }
+  .flt-txt.flt-active { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent); }
   thead th.sys-h { z-index: 3; }
   th.sortable { cursor: pointer; user-select: none; }
   th.sortable:hover { background: var(--hover); }
@@ -101,6 +121,9 @@
     <select id="selSection"><option value="">All sections</option></select>
     <span class="sep"></span>
     <select id="selArch"><option value="all">All</option><option value="local">Local-first</option><option value="binary">Single binary</option></select>
+    <span class="sep"></span>
+    <button id="btnFilters" onclick="toggleFilters()" title="Toggle per-column filters">🔎 Filters<span id="fltBadge"></span></button>
+    <button id="btnClearFilters" onclick="clearFilters()" style="display:none" title="Clear all column filters">✕ Clear filters</button>
     <span class="sep"></span>
     <button id="btnSort" onclick="toggleSort()" title="Sort by stars (click to toggle)">↑ Fewest first</button>
     <button id="btnRefresh" onclick="refreshStars()" title="Fetch live star counts from GitHub">🔄 Live</button>
@@ -228,7 +251,24 @@
     return;
   }
 
-  var current = { section: null, arch: 'all', sortKey: 'stars', sortAsc: true, sortStep: 0 };
+  var current = { section: null, arch: 'all', sortKey: 'stars', sortAsc: true, sortStep: 0, showFilters: false, colFilters: {} };
+
+  var featureTypes = { name: 'text', description: 'text' };
+  var allBool = [];
+  for (var gi0 = 0; gi0 < FEATURE_GROUPS.length; gi0++) {
+    for (var fi0 = 0; fi0 < FEATURE_GROUPS[gi0].features.length; fi0++) {
+      var feat0 = FEATURE_GROUPS[gi0].features[fi0];
+      featureTypes[feat0.id] = feat0.type;
+      if (feat0.type === 'bool' && feat0.id !== 'coverage') allBool.push(feat0.id);
+    }
+  }
+  for (var si0 = 0; si0 < SYSTEMS.length; si0++) {
+    var hits0 = 0;
+    for (var b0 = 0; b0 < allBool.length; b0++) {
+      if (SYSTEMS[si0][allBool[b0]] === true) hits0++;
+    }
+    SYSTEMS[si0].coverage = Math.round(hits0 / allBool.length * 100);
+  }
 
   // ── theme ──
   var dark = window.matchMedia('(prefers-color-scheme: dark)').matches;
@@ -258,8 +298,43 @@
     return String(n);
   }
 
+  function escAttr(s) {
+    return String(s == null ? '' : s)
+      .replace(/&/g, '&amp;')
+      .replace(/"/g, '&quot;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;');
+  }
+
+  function activeFilterCount() {
+    var n = 0;
+    for (var k in current.colFilters) {
+      if (Object.prototype.hasOwnProperty.call(current.colFilters, k) && current.colFilters[k]) n++;
+    }
+    return n;
+  }
+
+  function updateFilterUI() {
+    var n = activeFilterCount();
+    document.getElementById('btnFilters').classList.toggle('on', current.showFilters);
+    document.getElementById('fltBadge').textContent = n > 0 ? ' (' + n + ')' : '';
+    document.getElementById('btnClearFilters').style.display = n > 0 ? '' : 'none';
+  }
+
+  window.toggleFilters = function() {
+    current.showFilters = !current.showFilters;
+    updateFilterUI();
+    filter();
+  };
+
+  window.clearFilters = function() {
+    current.colFilters = {};
+    updateFilterUI();
+    filter();
+  };
+
   // ── render ──
-  function render(filtered) {
+  function render(filtered, opts) {
     document.getElementById('legendCount').textContent = filtered.length + ' systems';
     
     var groups = FEATURE_GROUPS;
@@ -273,52 +348,65 @@
       }
     }
 
-    // thead
-    function arrow(k) {
-      if (current.sortKey !== k || current.sortStep === 0) return '';
-      return current.sortAsc ? ' ▲' : ' ▼';
-    }
-    var theadRows = [];
-    var secRow = '<tr><th class="sys-h sortable" data-key="name">System' + arrow('name') + '</th><th class="cmp-h" rowspan="2">Compare</th><th class="desc-h" rowspan="2">Description</th>';
-    var curSec = null, secSpan = 0, spans = [];
-    for (var i = 0; i < features.length; i++) {
-      if (features[i].glabel !== curSec) {
-        if (secSpan > 0) spans.push({ label: curSec, span: secSpan });
-        curSec = features[i].glabel; secSpan = 1;
-      } else { secSpan++; }
-    }
-    if (secSpan > 0) spans.push({ label: curSec, span: secSpan });
-    for (var s = 0; s < spans.length; s++) {
-      secRow += '<th class="sec" colspan="' + spans[s].span + '">' + spans[s].label + '</th>';
-    }
-    secRow += '</tr>';
-    theadRows.push(secRow);
+    if (opts && opts.tbodyOnly) {
+      var cntEl = document.getElementById('sysCountTh');
+      if (cntEl) cntEl.textContent = filtered.length + ' systems';
+    } else {
+      // thead
+      function arrow(k) {
+        if (current.sortKey !== k || current.sortStep === 0) return '';
+        return current.sortAsc ? ' ▲' : ' ▼';
+      }
+      var theadRows = [];
+      var secRow = '<tr><th class="sys-h sortable" data-key="name">System' + arrow('name') + '</th><th class="cmp-h" rowspan="2">Compare</th><th class="desc-h" rowspan="2">Description</th>';
+      var curSec = null, secSpan = 0, spans = [];
+      for (var i = 0; i < features.length; i++) {
+        if (features[i].glabel !== curSec) {
+          if (secSpan > 0) spans.push({ label: curSec, span: secSpan });
+          curSec = features[i].glabel; secSpan = 1;
+        } else { secSpan++; }
+      }
+      if (secSpan > 0) spans.push({ label: curSec, span: secSpan });
+      for (var s = 0; s < spans.length; s++) {
+        secRow += '<th class="sec" colspan="' + spans[s].span + '">' + spans[s].label + '</th>';
+      }
+      secRow += '</tr>';
+      theadRows.push(secRow);
 
-    var featRow = '<tr><th class="sys-h">' + filtered.length + ' systems</th>';
-    for (var j = 0; j < features.length; j++) {
-      var fid = features[j].f.id;
-      var isSortable = fid !== 'stars';
-      featRow += '<th class="feat' + (isSortable ? ' sortable' : '') + '"' + (isSortable ? ' data-key="' + fid + '"' : '') + '>' + features[j].f.label + arrow(fid) + '</th>';
-    }
-    featRow += '</tr>';
-    theadRows.push(featRow);
-    document.getElementById('thead').innerHTML = theadRows.join('');
+      var featRow = '<tr><th id="sysCountTh" class="sys-h">' + filtered.length + ' systems</th>';
+      for (var j = 0; j < features.length; j++) {
+        var fid = features[j].f.id;
+        var isSortable = fid !== 'stars';
+        featRow += '<th class="feat' + (isSortable ? ' sortable' : '') + '"' + (isSortable ? ' data-key="' + fid + '"' : '') + '>' + features[j].f.label + arrow(fid) + '</th>';
+      }
+      featRow += '</tr>';
+      theadRows.push(featRow);
 
-    // Compute coverage score per system (% of bool features)
-    var allBool = [];
-    for (var g = 0; g < FEATURE_GROUPS.length; g++) {
-      for (var f = 0; f < FEATURE_GROUPS[g].features.length; f++) {
-        if (FEATURE_GROUPS[g].features[f].type === 'bool' && FEATURE_GROUPS[g].features[f].id !== 'coverage') {
-          allBool.push(FEATURE_GROUPS[g].features[f].id);
+      if (current.showFilters) {
+        var nameVal = current.colFilters.name || '';
+        var descVal = current.colFilters.description || '';
+        var fltRow = '<tr class="filter-row">';
+        fltRow += '<th class="sys-h"><input type="text" class="flt-txt' + (nameVal ? ' flt-active' : '') + '" data-fkey="name" placeholder="Filter name..." value="' + escAttr(nameVal) + '"></th>';
+        fltRow += '<th class="cmp-h"></th>';
+        fltRow += '<th class="desc-h"><input type="text" class="flt-txt' + (descVal ? ' flt-active' : '') + '" data-fkey="description" placeholder="Filter description..." value="' + escAttr(descVal) + '"></th>';
+        for (var fj = 0; fj < features.length; fj++) {
+          var ff = features[fj].f;
+          var curF = current.colFilters[ff.id] || '';
+          if (ff.type === 'bool') {
+            var bCls = curF === 'yes' ? ' flt-yes' : (curF === 'no' ? ' flt-no' : '');
+            var bLbl = curF === 'yes' ? '✅' : (curF === 'no' ? '—' : '·');
+            fltRow += '<th class="feat"><button type="button" class="flt-bool' + bCls + '" data-fkey="' + ff.id + '" title="Filter: any → ✅ → —">' + bLbl + '</button></th>';
+          } else if (ff.type === 'number') {
+            fltRow += '<th class="feat"><input type="text" class="flt-txt flt-num' + (curF ? ' flt-active' : '') + '" data-fkey="' + ff.id + '" placeholder="≥" title="Number or &gt;=, &lt;=, &gt;, &lt;, =" value="' + escAttr(curF) + '"></th>';
+          } else {
+            fltRow += '<th class="feat"><input type="text" class="flt-txt' + (curF ? ' flt-active' : '') + '" data-fkey="' + ff.id + '" placeholder="Filter..." value="' + escAttr(curF) + '"></th>';
+          }
         }
+        fltRow += '</tr>';
+        theadRows.push(fltRow);
       }
-    }
-    for (var si = 0; si < filtered.length; si++) {
-      var hits = 0;
-      for (var b = 0; b < allBool.length; b++) {
-        if (filtered[si][allBool[b]] === true) hits++;
-      }
-      filtered[si].coverage = Math.round(hits / allBool.length * 100);
+
+      document.getElementById('thead').innerHTML = theadRows.join('');
     }
 
     // best values
@@ -357,9 +445,17 @@
       row += '</tr>';
       tbodyRows.push(row);
     }
-    document.getElementById('tbody').innerHTML = tbodyRows.join('');
-    var r1 = document.querySelector('#thead tr:first-child th');
-    if (r1) document.documentElement.style.setProperty('--row1-h', r1.getBoundingClientRect().height + 'px');
+    if (tbodyRows.length === 0) {
+      document.getElementById('tbody').innerHTML = '<tr><td colspan="' + (3 + features.length) + '" style="padding:1.5rem;text-align:center;color:var(--muted);">No systems match the current filters.</td></tr>';
+    } else {
+      document.getElementById('tbody').innerHTML = tbodyRows.join('');
+    }
+    if (!(opts && opts.tbodyOnly)) {
+      var r1 = document.querySelector('#thead tr:nth-child(1) th.sec') || document.querySelector('#thead tr:first-child th');
+      if (r1) document.documentElement.style.setProperty('--row1-h', r1.getBoundingClientRect().height + 'px');
+      var r2 = document.querySelector('#thead tr:nth-child(2) th');
+      if (r2) document.documentElement.style.setProperty('--row2-h', r2.getBoundingClientRect().height + 'px');
+    }
   }
 
   function cmpVal(a, b, key, asc) {
@@ -380,12 +476,47 @@
     return asc ? r : -r;
   }
 
-  function filter() {
+  function matchesColFilters(sys) {
+    for (var k in current.colFilters) {
+      if (!Object.prototype.hasOwnProperty.call(current.colFilters, k)) continue;
+      var fv = current.colFilters[k];
+      if (!fv) continue;
+      var ftype = featureTypes[k] || 'text';
+      var val = sys[k];
+      if (ftype === 'bool') {
+        if (fv === 'yes' && val !== true) return false;
+        if (fv === 'no' && val === true) return false;
+      } else if (ftype === 'number') {
+        var m = String(fv).trim().match(/^(>=|<=|>|<|=)?\s*(-?\d+(?:\.\d+)?)$/);
+        if (m) {
+          if (typeof val !== 'number') return false;
+          var op = m[1] || '>=';
+          var num = parseFloat(m[2]);
+          if (op === '>=' && !(val >= num)) return false;
+          if (op === '<=' && !(val <= num)) return false;
+          if (op === '>' && !(val > num)) return false;
+          if (op === '<' && !(val < num)) return false;
+          if (op === '=' && !(val === num)) return false;
+        } else {
+          var s = String(val == null ? '' : val).toLowerCase();
+          if (s.indexOf(String(fv).trim().toLowerCase()) === -1) return false;
+        }
+      } else {
+        var txt = String(val || '').toLowerCase();
+        if (txt.indexOf(String(fv).trim().toLowerCase()) === -1) return false;
+      }
+    }
+    return true;
+  }
+
+  function filter(opts) {
     var filtered = SYSTEMS.slice();
     if (current.arch === 'local') filtered = filtered.filter(function(s) { return s.offline === true; });
     if (current.arch === 'binary') filtered = filtered.filter(function(s) { return s.singleBinary === true; });
+    filtered = filtered.filter(matchesColFilters);
     filtered.sort(function(a, b) { return cmpVal(a, b, current.sortKey, current.sortAsc); });
-    render(filtered);
+    render(filtered, opts);
+    applyCompareState();
   }
 
   // ── sort toggle (button = stars shortcut) ──
@@ -399,6 +530,23 @@
 
   // ── click-to-sort on any header: 3-state cycle (desc → asc → reset) ──
   document.getElementById('thead').addEventListener('click', function(e) {
+    var boolBtn = e.target.closest('button.flt-bool');
+    if (boolBtn) {
+      e.stopPropagation();
+      var fk = boolBtn.getAttribute('data-fkey');
+      if (!fk) return;
+      var cur = current.colFilters[fk];
+      var next = !cur ? 'yes' : (cur === 'yes' ? 'no' : null);
+      if (next) current.colFilters[fk] = next;
+      else delete current.colFilters[fk];
+      boolBtn.classList.remove('flt-yes', 'flt-no');
+      if (next === 'yes') { boolBtn.classList.add('flt-yes'); boolBtn.textContent = '✅'; }
+      else if (next === 'no') { boolBtn.classList.add('flt-no'); boolBtn.textContent = '—'; }
+      else { boolBtn.textContent = '·'; }
+      updateFilterUI();
+      filter({ tbodyOnly: true });
+      return;
+    }
     var th = e.target.closest('th.sortable');
     if (!th) return;
     var key = th.getAttribute('data-key');
@@ -413,6 +561,22 @@
     }
     document.getElementById('btnSort').textContent = (current.sortKey === 'stars' && current.sortAsc) ? '↑ Fewest first' : '↓ Most stars';
     filter();
+  });
+
+  document.getElementById('thead').addEventListener('input', function(e) {
+    var inp = e.target.closest('input.flt-txt');
+    if (!inp) return;
+    var k = inp.getAttribute('data-fkey');
+    if (!k) return;
+    if (inp.value && inp.value.trim() !== '') {
+      current.colFilters[k] = inp.value;
+      inp.classList.add('flt-active');
+    } else {
+      delete current.colFilters[k];
+      inp.classList.remove('flt-active');
+    }
+    updateFilterUI();
+    filter({ tbodyOnly: true });
   });
 
   // ── live stars ──
