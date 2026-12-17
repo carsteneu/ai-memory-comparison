@@ -3,7 +3,7 @@
 > **Open-source fact table.** Every claim links to public README, docs, or source.
 > Corrections via PR welcome. No affiliation with any listed project.
 
-**Last updated:** 2026-10-01  
+**Last updated:** 2026-12-17  
 **Systems:** 87  
 **Live:** [carsteneu.github.io/ai-memory-comparison](https://carsteneu.github.io/ai-memory-comparison/)
 
@@ -23,83 +23,83 @@
 | [gitmem](https://github.com/gitmem-dev/gitmem) | 9 | TypeScript | MIT | 2026-04 | MCP server, BM25+semantic, 17 schema fields, keywords, local-first |
 | [Midas](https://github.com/vornicx/Midas) | 14 | Python + TS | Apache 2.0 | 2026-06-04 | Local governed memory + trust plane — source-traceable recall, action guard, conflicts/time-travel, $0 default ingest |
 | [mnemos](https://github.com/arhuman/mnemos) | 14 | Go | MIT | 2026-06-29 | Local cited memory for AI agents — single Go binary indexing Markdown/docs/code into SQLite FTS5 + optional embeddings, served over MCP |
-| [VIR](https://github.com/djolex999/vir) | 15 | TypeScript | MIT | 2026-04 | Obsidian-native LLM Wiki: retroactive Claude Code session distillation, MCP+CLI daemon, confidence-scored markdown notes |
 | [Engram Alpha](https://github.com/techtheist/engram) | 18 | Rust | MIT | 2026-07-03 | Typed graph memory for coding agents — 8 node types, 7 edge types, SQLite+vec+FTS5, IDE plugins, browser UI |
-| [fidelis](https://github.com/hermes-labs-ai/fidelis) | 23 | Python | MIT | 2026-03 | Non-LLM agent memory, BM25 + rerank, 83.2% R@1 on LongMemEval-S, depends on mem0 |
 | [Fullerenes](https://github.com/codebreaker77/Fullerenes) | 23 | TypeScript | MIT | 2026-04-25 | Zero-LLM Tree-sitter code graph, blast radius analysis, 64% SWE-bench token reduction |
+| [VIR](https://github.com/djolex999/vir) | 24 | TypeScript | MIT | 2026-04 | Obsidian-native LLM Wiki: retroactive Claude Code session distillation, MCP+CLI daemon, confidence-scored markdown notes |
+| [fidelis](https://github.com/hermes-labs-ai/fidelis) | 26 | Python | MIT | 2026-03 | Non-LLM agent memory, BM25 + rerank, 83.2% R@1 on LongMemEval-S, depends on mem0 |
 | [Noosphere](https://github.com/SweetSophia/noosphere) | 26 | TypeScript | Apache-2.0 | 2026-04-11 | Universal wiki + memory layer, multi-provider recall orchestration, conflict resolution, promotion pipeline, Obsidian sync |
 | [Kage](https://github.com/kage-core/Kage) | 32 | TypeScript | GPL-3.0-only | 2026-05 | Verified memory for coding agents — every memory is checked against the code it cites |
 | [Continuity v2](https://github.com/Haustorium12/continuity-v2) | 35 | Python | MIT | 2026-04 | SSE proxy for Claude Code, FTS5+ANN search, compaction hooks, thread recall via BFS graph |
-| [YesMem](https://github.com/carsteneu/yesmem) | 42 | Go | Apache 2.0 | 2026-04-09 | Project continuity layer with deepest data model and proxy collapse |
+| [YesMem](https://github.com/carsteneu/yesmem) | 48 | Go | Apache 2.0 | 2026-04-09 | Project continuity layer with deepest data model and proxy collapse |
 | [LWC](https://github.com/JanYork/llm-wiki-cli) | 52 | Rust | Apache-2.0 | 2026-07-29 | Agent-driven proactive memory CLI that maintains persistent, source-grounded Wiki knowledge across sessions |
 | [pond](https://github.com/tenequm/pond) | 58 | Rust | Apache-2.0 | 2026-05-07 | Lossless session archive and search for AI agents — Lance storage, local embeddings, every session from every client in one pond |
 | [Origin](https://github.com/7xuanlu/origin) | 64 | Rust | Apache 2.0 | 2026-04-19 | Local-first Rust daemon with git-versioned memories, distilled wiki pages, and knowledge graph |
-| [CommonGround](https://github.com/Intelligent-Internet/CommonGround) | 151 | TypeScript | MIT | 2025-11 | Shared agent workspace: collaborative memory, pub/sub events, agent directory |
+| [CommonGround](https://github.com/Intelligent-Internet/CommonGround) | 153 | TypeScript | MIT | 2025-11 | Shared agent workspace: collaborative memory, pub/sub events, agent directory |
 | [Mengram](https://github.com/alibaizhanov/mengram) | 192 | Python | Apache 2.0 | 2026-02-10 | 3-tier memory (semantic/episodic/procedural), 30 MCP tools, experience-driven procedure evolution |
-| [ClawMem](https://github.com/yoloshii/ClawMem) | 212 | TypeScript | MIT | 2026-02-06 | On-device, hybrid BM25+vector+RRF+cross-encoder, 5+ search modes, conflict detection |
-| [omega-memory](https://github.com/omega-memory/omega-memory) | 218 | Python | MIT | 2026-01 | 28-tool multi-agent memory, 5 search modes, all lifecycle features, LongMemEval 76.8% |
-| [ArcRift](https://github.com/Eshaan-Nair/ArcRift) | 245 | TypeScript | MIT | 2026-04-21 | Tauri desktop app + Chrome ext + MCP, hybrid search, KG extraction, codebase indexing |
+| [ClawMem](https://github.com/yoloshii/ClawMem) | 215 | TypeScript | MIT | 2026-02-06 | On-device, hybrid BM25+vector+RRF+cross-encoder, 5+ search modes, conflict detection |
+| [omega-memory](https://github.com/omega-memory/omega-memory) | 233 | Python | MIT | 2026-01 | 28-tool multi-agent memory, 5 search modes, all lifecycle features, LongMemEval 76.8% |
+| [ArcRift](https://github.com/Eshaan-Nair/ArcRift) | 252 | TypeScript | MIT | 2026-04-21 | Tauri desktop app + Chrome ext + MCP, hybrid search, KG extraction, codebase indexing |
 | [MoltBrain](https://github.com/nhevers/MoltBrain) | 253 | TypeScript | ? | 2026-01-26 | Long-term memory, MoltBook multi-agent, web viewer, ChromaDB |
 | [YourMemory](https://github.com/sachitrafa/YourMemory) | 265 | Python | CC BY-NC 4.0 | 2026-03-02 | Self-hosted MCP server, Ebbinghaus forgetting, NER+graph, LoCoMo 59%/LongMemEval 89.4% |
 | [Jumbo](https://github.com/jumbocontext/jumbo.cli) | 270 | TypeScript | AGPL-3.0 | 2025-12-05 | Goal-driven memory system that serves the right context at the right time |
-| [AIPass](https://github.com/AIOSAI/AIPass) | 287 | Python | MIT | 2026-02 | CLI-native agent workspace, ChromaDB, auto-rollover, no delete |
-| [icarus](https://github.com/esaradev/icarus-memory-infra) | 290 | Python | MIT | 2026-03-24 | Provenance, rollback, 3-layer: working+session+wiki, 23 schema fields |
-| [MemLayer](https://github.com/divagr18/memlayer) | 292 | Python | MIT | 2025-11-16 | 3-line LTM for any LLM: hybrid vector+graph, 3 speed tiers, salience gating, offline mode |
-| [shodh-memory](https://github.com/varun29ankuS/shodh-memory) | 296 | Rust | ? | 2025-12-03 | Cognitive: learns from use, forgets irrelevant, TinyBERT NER, RichContext |
-| [Memory Palace](https://github.com/AGI-is-going-to-arrive/Memory-Palace) | 314 | Python | MIT | 2026-02-19 | Forgetting engine, snapshot rollback, intent-aware search, 4 maintenance engines |
+| [icarus](https://github.com/esaradev/icarus-memory-infra) | 289 | Python | MIT | 2026-03-24 | Provenance, rollback, 3-layer: working+session+wiki, 23 schema fields |
+| [MemLayer](https://github.com/divagr18/memlayer) | 308 | Python | MIT | 2025-11-16 | 3-line LTM for any LLM: hybrid vector+graph, 3 speed tiers, salience gating, offline mode |
+| [Memory Palace](https://github.com/AGI-is-going-to-arrive/Memory-Palace) | 319 | Python | MIT | 2026-02-19 | Forgetting engine, snapshot rollback, intent-aware search, 4 maintenance engines |
 | [Statewave](https://github.com/smaramwbc/statewave) | 322 | Python | Apache-2.0 | 2026-04-24 | Memory runtime that compiles raw episodes into typed, provenance-tagged memories and assembles deterministic, token-bounded context bundles — instead of query-time retrieval |
+| [AIPass](https://github.com/AIOSAI/AIPass) | 323 | Python | MIT | 2026-02 | CLI-native agent workspace, ChromaDB, auto-rollover, no delete |
+| [shodh-memory](https://github.com/varun29ankuS/shodh-memory) | 335 | Rust | ? | 2025-12-03 | Cognitive: learns from use, forgets irrelevant, TinyBERT NER, RichContext |
 | [memorix](https://github.com/memorix-ai/memorix) | 433 | Python | Apache 2.0 | 2026-02-14 | Generic vector-store SDK wrapping FAISS/Qdrant — NOT agent memory |
 | [TeleMem](https://github.com/Tele-AI/TeleMem) | 461 | Python | MIT | 2026-05 | Mem0 drop-in replacement: semantic dedup, multimodal video, multi-user |
-| [Octopoda-OS](https://github.com/RyjoxTechnologies/Octopoda-OS) | 487 | Python | MIT | 2026-04-02 | Memory OS: loop detection, agent messaging, crash recovery, 29 MCP tools |
+| [Octopoda-OS](https://github.com/RyjoxTechnologies/Octopoda-OS) | 486 | Python | MIT | 2026-04-02 | Memory OS: loop detection, agent messaging, crash recovery, 29 MCP tools |
 | [Caura](https://github.com/caura-ai/caura) | 487 | Python | Apache-2.0 | 2026-04-27 | Governed shared memory for multi-tenant, multi-agent AI fleets — LLM-enriched memories with visibility scopes, trust tiers, keystone policies, auto-extracted knowledge graph, exposed over MCP and REST |
-| [MemoMind](https://github.com/24kchengYe/MemoMind) | 604 | Python | ? | 2026-03-15 | GPU-accelerated, 4-way hybrid retrieval, 4600+ entities, web dashboard |
-| [memoir](https://github.com/zhangfengcdt/memoir) | 617 | Python | Apache-2.0 | 2025-08 | Git-like branch/commit/merge memory, visual explorer, Claude+Codex plugins |
-| [vestige](https://github.com/samvallad33/vestige) | 646 | Rust | AGPL-3.0 | 2026-01-25 | Local-first cognitive memory for AI agents — FSRS-6 decay, prediction-error-gated ingest, MCP-native, single Rust binary with embedded dashboard |
-| [Memora](https://github.com/agentic-box/memora) | 726 | Python | MIT | 2025-11-11 | MCP memory: hybrid RRF, auto-hierarchy, LLM dedup, live graph UI, event-driven multi-agent |
+| [MemoMind](https://github.com/24kchengYe/MemoMind) | 593 | Python | ? | 2026-03-15 | GPU-accelerated, 4-way hybrid retrieval, 4600+ entities, web dashboard |
+| [memoir](https://github.com/zhangfengcdt/memoir) | 658 | Python | Apache-2.0 | 2025-08 | Git-like branch/commit/merge memory, visual explorer, Claude+Codex plugins |
+| [vestige](https://github.com/samvallad33/vestige) | 666 | Rust | AGPL-3.0 | 2026-01-25 | Local-first cognitive memory for AI agents — FSRS-6 decay, prediction-error-gated ingest, MCP-native, single Rust binary with embedded dashboard |
 | [second-brain](https://github.com/rahilp/second-brain-cloudflare) | 746 | TypeScript | MIT | 2026-05-17 | Serverless Cloudflare memory, time-decay reranking, smart merge LLM, one-click deploy |
-| [stash](https://github.com/alash3al/stash) | 769 | Go | Apache 2.0 | 2026-04-24 | Go binary, 8-stage consolidation pipeline, causal link + hypothesis engine |
-| [context-infra](https://github.com/grapeot/context-infrastructure) | 772 | Python | MIT | 2026-03-16 | Memory + rules + skills + scheduled observations |
-| [Wax](https://github.com/christopherkarani/Wax) | 803 | Swift | Apache 2.0 | 2026-01-20 | Swift/Metal, Apple Silicon, single-file, sub-ms RAG, EAV entities, hybrid FTS+HNSW |
+| [Memora](https://github.com/agentic-box/memora) | 756 | Python | MIT | 2025-11-11 | MCP memory: hybrid RRF, auto-hierarchy, LLM dedup, live graph UI, event-driven multi-agent |
+| [stash](https://github.com/alash3al/stash) | 773 | Go | Apache 2.0 | 2026-04-24 | Go binary, 8-stage consolidation pipeline, causal link + hypothesis engine |
+| [Wax](https://github.com/christopherkarani/Wax) | 815 | Swift | Apache 2.0 | 2026-01-20 | Swift/Metal, Apple Silicon, single-file, sub-ms RAG, EAV entities, hybrid FTS+HNSW |
+| [context-infra](https://github.com/grapeot/context-infrastructure) | 906 | Python | MIT | 2026-03-16 | Memory + rules + skills + scheduled observations |
 | [deja-vu](https://github.com/vshulcz/deja-vu) | 1111 | Go | MIT | 2026-07-01 | Retroactive local memory for 34 coding agents — indexes existing session transcripts, no capture step, no LLM calls, serves via MCP/hooks |
-| [token-savior](https://github.com/Mibayy/token-savior) | 1159 | Python | MIT | 2026-03-30 | FTS5+vector hybrid RRF, Tree-sitter code graph, Thompson-sampled persona lattice |
-| [LightMem](https://github.com/zjunlp/LightMem) | 1182 | Python | MIT | 2025-05 | ICLR 2026: lightweight memory-augmented generation with adaptive gating |
-| [mem9](https://github.com/mem9-ai/mem9) | 1220 | TypeScript | Apache 2.0 | 2026-01 | TiDB Cloud backed, hybrid search, multi-agent spaces, conflict resolution, 6 platforms |
-| [nocturne](https://github.com/Dataojitori/nocturne_memory) | 1372 | Python | MIT | 2025-12-25 | Rollbackable, visual LTM for MCP agents, no vector RAG, 9 MCP clients |
-| [LangMem](https://github.com/langchain-ai/langmem) | 1692 | Python | MIT | 2025-02 | LangChain memory toolkit — library only, no CLI/plugin, requires API keys |
-| [opencode-mem](https://github.com/tickernelz/opencode-mem) | 1704 | TypeScript | ? | 2026-01-10 | OpenCode plugin, local vector DB, dashboard, dedup, persona extraction |
+| [mem9](https://github.com/mem9-ai/mem9) | 1237 | TypeScript | Apache 2.0 | 2026-01 | TiDB Cloud backed, hybrid search, multi-agent spaces, conflict resolution, 6 platforms |
+| [LightMem](https://github.com/zjunlp/LightMem) | 1238 | Python | MIT | 2025-05 | ICLR 2026: lightweight memory-augmented generation with adaptive gating |
+| [token-savior](https://github.com/Mibayy/token-savior) | 1249 | Python | MIT | 2026-03-30 | FTS5+vector hybrid RRF, Tree-sitter code graph, Thompson-sampled persona lattice |
+| [nocturne](https://github.com/Dataojitori/nocturne_memory) | 1452 | Python | MIT | 2025-12-25 | Rollbackable, visual LTM for MCP agents, no vector RAG, 9 MCP clients |
+| [LangMem](https://github.com/langchain-ai/langmem) | 1823 | Python | MIT | 2025-02 | LangChain memory toolkit — library only, no CLI/plugin, requires API keys |
 | [mcp-memory-service](https://github.com/doobidoo/mcp-memory-service) | 1928 | Python | Apache 2.0 | 2024-12-26 | Persistent memory for AI agent pipelines, REST API + MCP + knowledge graph + auto-consolidation |
-| [memanto](https://github.com/moorcheh-ai/memanto) | 2303 | Python | MIT | 2026-03 | Vector-only (no graph), 13 memory types, 5 search modes, LoCoMo 87.1% SOTA |
+| [opencode-mem](https://github.com/tickernelz/opencode-mem) | 1946 | TypeScript | ? | 2026-01-10 | OpenCode plugin, local vector DB, dashboard, dedup, persona extraction |
+| [memanto](https://github.com/moorcheh-ai/memanto) | 2538 | Python | MIT | 2026-03 | Vector-only (no graph), 13 memory types, 5 search modes, LoCoMo 87.1% SOTA |
 | [memsearch](https://github.com/zilliztech/memsearch) | 2570 | Python | Apache 2.0 | 2025-08 | Cross-platform semantic memory: hybrid RRF, SHA-256 dedup, 3-layer progressive recall, ONNX bge-m3 |
-| [MemMachine](https://github.com/MemMachine/MemMachine) | 3229 | Python | Apache 2.0 | 2025-08 | Agentic retrieval with ChainOfQueryAgent multi-hop, 3-layer memory, Neo4j+PG |
-| [MIRIX](https://github.com/MIRIX-AI/MIRIX) | 3449 | Python | MIT | 2025-09 | 6-type memory architecture, LoCoMo 85.38% SOTA, 99.9% storage reduction, best extraction pipeline |
-| [Acontext](https://github.com/memodb-io/Acontext) | 3697 | JS/TS/Go/Python | Apache-2.0 | 2025-10 | Agent Skills as a Memory Layer — auto-captures learnings as Markdown skill files, progressive disclosure retrieval |
+| [MemMachine](https://github.com/MemMachine/MemMachine) | 3107 | Python | Apache 2.0 | 2025-08 | Agentic retrieval with ChainOfQueryAgent multi-hop, 3-layer memory, Neo4j+PG |
+| [MIRIX](https://github.com/MIRIX-AI/MIRIX) | 3533 | Python | MIT | 2025-09 | 6-type memory architecture, LoCoMo 85.38% SOTA, 99.9% storage reduction, best extraction pipeline |
+| [Acontext](https://github.com/memodb-io/Acontext) | 3693 | JS/TS/Go/Python | Apache-2.0 | 2025-10 | Agent Skills as a Memory Layer — auto-captures learnings as Markdown skill files, progressive disclosure retrieval |
 | [MemoryBear](https://github.com/Suanmo/MemoryBear) | 4167 | Python | Apache 2.0 | 2025-06 | Bio-inspired 6-engine memory: perception, graph, hybrid search, Ebbinghaus forgetting, reflection |
-| [memory-lancedb-pro](https://github.com/CortexReach/memory-lancedb-pro) | 4454 | TypeScript | MIT | 2025-11 | LanceDB plugin: 6-stage hybrid pipeline, Weibull decay, dreaming sidecar, multi-scope |
+| [memory-lancedb-pro](https://github.com/CortexReach/memory-lancedb-pro) | 4439 | TypeScript | MIT | 2025-11 | LanceDB plugin: 6-stage hybrid pipeline, Weibull decay, dreaming sidecar, multi-scope |
 | [OpenMemory](https://github.com/CaviraOSS/OpenMemory) | 4485 | Python | Apache 2.0 | 2025-10 | HMD v2 cognitive engine: 5-sector decay, temporal KG, waypoint graph, document ingestion |
 | [m_flow](https://github.com/FlowElement-ai/m_flow) | 4497 | Python | Apache 2.0 | 2026-02 | Bio-inspired Graph RAG, 4-layer cone, graph-routed path-cost search, LoCoMo 81.8% #1 |
-| [obsidian-mind](https://github.com/breferrari/obsidian-mind) | 4788 | TypeScript | MIT | 2026-02-28 | Obsidian vault template, markdown-native memory, QMD hybrid RRF search |
-| [ByteRover](https://github.com/campfirein/byterover-cli) | 4961 | TypeScript | Elastic 2.0 | 2025-06-19 | Context tree with git-like VC, strongest benchmarks (LoCoMo 96.1) |
-| [engram](https://github.com/Gentleman-Programming/engram) | 6974 | Go | MIT | 2026-02-16 | Go binary agent memory with conflict surfacing and TUI |
-| [Honcho](https://github.com/plastic-labs/honcho) | 7424 | Python | AGPL-3.0 | 2024-04 | Memory library for stateful agents, theory-of-mind reasoning, multi-agent capable |
-| [ai-memory](https://github.com/akitaonrails/ai-memory) | 8687 | Rust | MIT | 2026-05-21 | Git-versioned markdown wiki, zero LLM mode, cross-agent handoffs |
-| [MemOS](https://github.com/MemTensor/MemOS) | 11668 | Python | Apache 2.0 | 2025-10 | Self-evolving memory OS, L1/L2/L3, MemCubes, time machine, strong benchmarks |
-| [EverOS](https://github.com/EverMind-AI/EverOS) | 13322 | Python | Apache 2.0 | 2025-10-28 | Self-evolving agent memory with evaluation framework |
+| [ByteRover](https://github.com/campfirein/byterover-cli) | 4945 | TypeScript | Elastic 2.0 | 2025-06-19 | Context tree with git-like VC, strongest benchmarks (LoCoMo 96.1) |
+| [obsidian-mind](https://github.com/breferrari/obsidian-mind) | 5606 | TypeScript | MIT | 2026-02-28 | Obsidian vault template, markdown-native memory, QMD hybrid RRF search |
+| [Honcho](https://github.com/plastic-labs/honcho) | 8529 | Python | AGPL-3.0 | 2024-04 | Memory library for stateful agents, theory-of-mind reasoning, multi-agent capable |
+| [engram](https://github.com/Gentleman-Programming/engram) | 8596 | Go | MIT | 2026-02-16 | Go binary agent memory with conflict surfacing and TUI |
+| [MemOS](https://github.com/MemTensor/MemOS) | 12664 | Python | Apache 2.0 | 2025-10 | Self-evolving memory OS, L1/L2/L3, MemCubes, time machine, strong benchmarks |
+| [EverOS](https://github.com/EverMind-AI/EverOS) | 14108 | Python | Apache 2.0 | 2025-10-28 | Self-evolving agent memory with evaluation framework |
 | [memU](https://github.com/NevaMind-AI/memU) | 14387 | Python | MIT | 2025-09 | Always-on memory for 24/7 proactive agents, 3-tier layered, LoCoMo 92.09%, 5 modality preprocessing |
-| [Memvid](https://github.com/memvid/memvid) | 16570 | Rust | Apache 2.0 | 2025-05-27 | Single-file memory (.mv2) with Smart Frames and time-travel |
-| [Memori](https://github.com/MemoriLabs/Memori) | 17037 | Python | Apache 2.0 | 2025-07-24 | Agent-native memory (captures execution, not just conversation) |
-| [Letta](https://github.com/letta-ai/letta) | 24994 | Python | Apache-2.0 | 2023-10 | Stateful agent platform, 3-tier memory (core/recall/archival), sleep-time dreaming |
+| [ai-memory](https://github.com/akitaonrails/ai-memory) | 17074 | Rust | MIT | 2026-05-21 | Git-versioned markdown wiki, zero LLM mode, cross-agent handoffs |
+| [Memvid](https://github.com/memvid/memvid) | 17461 | Rust | Apache 2.0 | 2025-05-27 | Single-file memory (.mv2) with Smart Frames and time-travel |
+| [Memori](https://github.com/MemoriLabs/Memori) | 18650 | Python | Apache 2.0 | 2025-07-24 | Agent-native memory (captures execution, not just conversation) |
+| [Letta](https://github.com/letta-ai/letta) | 25755 | Python | Apache-2.0 | 2023-10 | Stateful agent platform, 3-tier memory (core/recall/archival), sleep-time dreaming |
 | [TencentDB-AM](https://github.com/Tencent/TencentDB-Agent-Memory) | 26051 | TypeScript | MIT | 2026-04-07 | Mermaid symbolic memory, L0→L3 pyramid, 61% token reduction |
-| [agentmemory](https://github.com/rohitg00/agentmemory) | 29071 | TypeScript | Apache 2.0 | 2026-02-25 | 53 MCP tools, 12 hooks, 4-tier lifecycle, 3-way RRF, pi native |
-| [gbrain](https://github.com/garrytan/gbrain) | 30471 | TypeScript | MIT | 2025-07 | Garry Tan's production agent brain: zero-LLM KG, gap-aware synthesis, PGLite, dream cycle |
-| [Supermemory](https://github.com/supermemoryai/supermemory) | 31049 | TypeScript | MIT | 2024 | Cloud memory API, hybrid RAG+Memory, #1 benchmarks, Chrome ext+MCP+plugins |
-| [Cognee](https://github.com/topoteretes/cognee) | 31261 | Python | Apache 2.0 | 2023-08-16 | Memory control plane with remember/recall/forget/improve API |
-| [Graphiti](https://github.com/getzep/graphiti) | 31344 | Python | Apache 2.0 | 2024-08-08 | Temporal knowledge graph engine (powers Zep) |
-| [OpenViking](https://github.com/volcengine/OpenViking) | 39075 | Python | AGPL-3.0 | 2026-01-05 | ByteDance context DB, filesystem paradigm, L0/L1/L2 tiers, LoCoMo 82% |
-| [hindsight](https://github.com/vectorize-io/hindsight) | 44126 | Python | MIT | 2025-10 | Self-improving agentic memory, 91.4% LongMemEval, reflect engine, web dashboard |
-| [Nanobot](https://github.com/HKUDS/nanobot) | 48717 | Python | MIT | 2025-05 | 43.3k star AI agent framework — Dream is one subsystem, NOT dedicated memory |
-| [MemPalace](https://github.com/MemPalace/mempalace) | 59378 | Python | MIT | 2026-04-05 | Verbatim storage, palace metaphor, 96.6% LongMemEval raw retrieval |
-| [Mem0](https://github.com/mem0ai/mem0) | 66413 | Python | Apache 2.0 | 2023-06-20 | Memory-as-a-Service platform with best published benchmarks |
-| [claude-mem](https://github.com/thedotmack/claude-mem) | 95072 | TypeScript | Apache 2.0 | 2025-08-31 | Hooks-based observation capture with progressive disclosure |
+| [agentmemory](https://github.com/rohitg00/agentmemory) | 30969 | TypeScript | Apache 2.0 | 2026-02-25 | 53 MCP tools, 12 hooks, 4-tier lifecycle, 3-way RRF, pi native |
+| [Supermemory](https://github.com/supermemoryai/supermemory) | 32227 | TypeScript | MIT | 2024 | Cloud memory API, hybrid RAG+Memory, #1 benchmarks, Chrome ext+MCP+plugins |
+| [Graphiti](https://github.com/getzep/graphiti) | 33632 | Python | Apache 2.0 | 2024-08-08 | Temporal knowledge graph engine (powers Zep) |
+| [Cognee](https://github.com/topoteretes/cognee) | 34050 | Python | Apache 2.0 | 2023-08-16 | Memory control plane with remember/recall/forget/improve API |
+| [gbrain](https://github.com/garrytan/gbrain) | 34464 | TypeScript | MIT | 2025-07 | Garry Tan's production agent brain: zero-LLM KG, gap-aware synthesis, PGLite, dream cycle |
+| [OpenViking](https://github.com/volcengine/OpenViking) | 43791 | Python | AGPL-3.0 | 2026-01-05 | ByteDance context DB, filesystem paradigm, L0/L1/L2 tiers, LoCoMo 82% |
+| [Nanobot](https://github.com/HKUDS/nanobot) | 50828 | Python | MIT | 2025-05 | 43.3k star AI agent framework — Dream is one subsystem, NOT dedicated memory |
+| [MemPalace](https://github.com/MemPalace/mempalace) | 60975 | Python | MIT | 2026-04-05 | Verbatim storage, palace metaphor, 96.6% LongMemEval raw retrieval |
+| [hindsight](https://github.com/vectorize-io/hindsight) | 64262 | Python | MIT | 2025-10 | Self-improving agentic memory, 91.4% LongMemEval, reflect engine, web dashboard |
+| [Mem0](https://github.com/mem0ai/mem0) | 70620 | Python | Apache 2.0 | 2023-06-20 | Memory-as-a-Service platform with best published benchmarks |
+| [claude-mem](https://github.com/thedotmack/claude-mem) | 123199 | TypeScript | Apache 2.0 | 2025-08-31 | Hooks-based observation capture with progressive disclosure |
 
 ---
 
@@ -117,83 +117,83 @@
 | gitmem | 9 | TypeScript | MIT | — | 2026-04 | 17% |
 | Midas | 14 | Python + TS | Apache 2.0 | — | 2026-06-04 | 53% |
 | mnemos | 14 | Go | MIT | ✅ | 2026-06-29 | 23% |
-| VIR | 15 | TypeScript | MIT | — | 2026-04 | 35% |
 | Engram Alpha | 18 | Rust | MIT | ✅ | 2026-07-03 | 53% |
-| fidelis | 23 | Python | MIT | — | 2026-03 | 10% |
 | Fullerenes | 23 | TypeScript | MIT | — | 2026-04-25 | 15% |
+| VIR | 24 | TypeScript | MIT | — | 2026-04 | 35% |
+| fidelis | 26 | Python | MIT | — | 2026-03 | 10% |
 | Noosphere | 26 | TypeScript | Apache-2.0 | — | 2026-04-11 | 48% |
 | Kage | 32 | TypeScript | GPL-3.0-only | — | 2026-05 | 67% |
 | Continuity v2 | 35 | Python | MIT | — | 2026-04 | 13% |
-| YesMem | 42 | Go | Apache 2.0 | ✅ | 2026-04-09 | 87% |
+| YesMem | 48 | Go | Apache 2.0 | ✅ | 2026-04-09 | 87% |
 | LWC | 52 | Rust | Apache-2.0 | ✅ | 2026-07-29 | 52% |
 | pond | 58 | Rust | Apache-2.0 | ✅ | 2026-05-07 | 40% |
 | Origin | 64 | Rust | Apache 2.0 | — | 2026-04-19 | 63% |
-| CommonGround | 151 | TypeScript | MIT | — | 2025-11 | 8% |
+| CommonGround | 153 | TypeScript | MIT | — | 2025-11 | 8% |
 | Mengram | 192 | Python | Apache 2.0 | — | 2026-02-10 | 37% |
-| ClawMem | 212 | TypeScript | MIT | — | 2026-02-06 | 38% |
-| omega-memory | 218 | Python | MIT | — | 2026-01 | 43% |
-| ArcRift | 245 | TypeScript | MIT | — | 2026-04-21 | 32% |
+| ClawMem | 215 | TypeScript | MIT | — | 2026-02-06 | 38% |
+| omega-memory | 233 | Python | MIT | — | 2026-01 | 43% |
+| ArcRift | 252 | TypeScript | MIT | — | 2026-04-21 | 32% |
 | MoltBrain | 253 | TypeScript | ? | — | 2026-01-26 | 20% |
 | YourMemory | 265 | Python | CC BY-NC 4.0 | — | 2026-03-02 | 28% |
 | Jumbo | 270 | TypeScript | AGPL-3.0 | — | 2025-12-05 | 58% |
-| AIPass | 287 | Python | MIT | — | 2026-02 | 28% |
-| icarus | 290 | Python | MIT | — | 2026-03-24 | 18% |
-| MemLayer | 292 | Python | MIT | — | 2025-11-16 | 15% |
-| shodh-memory | 296 | Rust | ? | ✅ | 2025-12-03 | 32% |
-| Memory Palace | 314 | Python | MIT | — | 2026-02-19 | 33% |
+| icarus | 289 | Python | MIT | — | 2026-03-24 | 18% |
+| MemLayer | 308 | Python | MIT | — | 2025-11-16 | 15% |
+| Memory Palace | 319 | Python | MIT | — | 2026-02-19 | 33% |
 | Statewave | 322 | Python | Apache-2.0 | — | 2026-04-24 | 52% |
+| AIPass | 323 | Python | MIT | — | 2026-02 | 28% |
+| shodh-memory | 335 | Rust | ? | ✅ | 2025-12-03 | 32% |
 | memorix | 433 | Python | Apache 2.0 | — | 2026-02-14 | 7% |
 | TeleMem | 461 | Python | MIT | — | 2026-05 | 7% |
-| Octopoda-OS | 487 | Python | MIT | — | 2026-04-02 | 15% |
+| Octopoda-OS | 486 | Python | MIT | — | 2026-04-02 | 15% |
 | Caura | 487 | Python | Apache-2.0 | — | 2026-04-27 | 73% |
-| MemoMind | 604 | Python | ? | — | 2026-03-15 | 23% |
-| memoir | 617 | Python | Apache-2.0 | — | 2025-08 | 18% |
-| vestige | 646 | Rust | AGPL-3.0 | ✅ | 2026-01-25 | 48% |
-| Memora | 726 | Python | MIT | — | 2025-11-11 | 27% |
+| MemoMind | 593 | Python | ? | — | 2026-03-15 | 23% |
+| memoir | 658 | Python | Apache-2.0 | — | 2025-08 | 18% |
+| vestige | 666 | Rust | AGPL-3.0 | ✅ | 2026-01-25 | 48% |
 | second-brain | 746 | TypeScript | MIT | — | 2026-05-17 | 23% |
-| stash | 769 | Go | Apache 2.0 | ✅ | 2026-04-24 | 33% |
-| context-infra | 772 | Python | MIT | — | 2026-03-16 | 23% |
-| Wax | 803 | Swift | Apache 2.0 | ✅ | 2026-01-20 | 17% |
+| Memora | 756 | Python | MIT | — | 2025-11-11 | 27% |
+| stash | 773 | Go | Apache 2.0 | ✅ | 2026-04-24 | 33% |
+| Wax | 815 | Swift | Apache 2.0 | ✅ | 2026-01-20 | 17% |
+| context-infra | 906 | Python | MIT | — | 2026-03-16 | 23% |
 | deja-vu | 1111 | Go | MIT | ✅ | 2026-07-01 | 58% |
-| token-savior | 1159 | Python | MIT | — | 2026-03-30 | 28% |
-| LightMem | 1182 | Python | MIT | — | 2025-05 | 3% |
-| mem9 | 1220 | TypeScript | Apache 2.0 | — | 2026-01 | 33% |
-| nocturne | 1372 | Python | MIT | — | 2025-12-25 | 23% |
-| LangMem | 1692 | Python | MIT | — | 2025-02 | 3% |
-| opencode-mem | 1704 | TypeScript | ? | — | 2026-01-10 | 15% |
+| mem9 | 1237 | TypeScript | Apache 2.0 | — | 2026-01 | 33% |
+| LightMem | 1238 | Python | MIT | — | 2025-05 | 3% |
+| token-savior | 1249 | Python | MIT | — | 2026-03-30 | 28% |
+| nocturne | 1452 | Python | MIT | — | 2025-12-25 | 23% |
+| LangMem | 1823 | Python | MIT | — | 2025-02 | 3% |
 | mcp-memory-service | 1928 | Python | Apache 2.0 | — | 2024-12-26 | 68% |
-| memanto | 2303 | Python | MIT | — | 2026-03 | 28% |
+| opencode-mem | 1946 | TypeScript | ? | — | 2026-01-10 | 15% |
+| memanto | 2538 | Python | MIT | — | 2026-03 | 28% |
 | memsearch | 2570 | Python | Apache 2.0 | — | 2025-08 | 18% |
-| MemMachine | 3229 | Python | Apache 2.0 | — | 2025-08 | 32% |
-| MIRIX | 3449 | Python | MIT | — | 2025-09 | 40% |
-| Acontext | 3697 | JS/TS/Go/Python | Apache-2.0 | — | 2025-10 | 22% |
+| MemMachine | 3107 | Python | Apache 2.0 | — | 2025-08 | 32% |
+| MIRIX | 3533 | Python | MIT | — | 2025-09 | 40% |
+| Acontext | 3693 | JS/TS/Go/Python | Apache-2.0 | — | 2025-10 | 22% |
 | MemoryBear | 4167 | Python | Apache 2.0 | — | 2025-06 | 55% |
-| memory-lancedb-pro | 4454 | TypeScript | MIT | — | 2025-11 | 15% |
+| memory-lancedb-pro | 4439 | TypeScript | MIT | — | 2025-11 | 15% |
 | OpenMemory | 4485 | Python | Apache 2.0 | — | 2025-10 | 25% |
 | m_flow | 4497 | Python | Apache 2.0 | — | 2026-02 | 23% |
-| obsidian-mind | 4788 | TypeScript | MIT | — | 2026-02-28 | 22% |
-| ByteRover | 4961 | TypeScript | Elastic 2.0 | — | 2025-06-19 | 25% |
-| engram | 6974 | Go | MIT | ✅ | 2026-02-16 | 38% |
-| Honcho | 7424 | Python | AGPL-3.0 | — | 2024-04 | 18% |
-| ai-memory | 8687 | Rust | MIT | ✅ | 2026-05-21 | 32% |
-| MemOS | 11668 | Python | Apache 2.0 | — | 2025-10 | 27% |
-| EverOS | 13322 | Python | Apache 2.0 | — | 2025-10-28 | 23% |
+| ByteRover | 4945 | TypeScript | Elastic 2.0 | — | 2025-06-19 | 25% |
+| obsidian-mind | 5606 | TypeScript | MIT | — | 2026-02-28 | 22% |
+| Honcho | 8529 | Python | AGPL-3.0 | — | 2024-04 | 18% |
+| engram | 8596 | Go | MIT | ✅ | 2026-02-16 | 38% |
+| MemOS | 12664 | Python | Apache 2.0 | — | 2025-10 | 27% |
+| EverOS | 14108 | Python | Apache 2.0 | — | 2025-10-28 | 23% |
 | memU | 14387 | Python | MIT | — | 2025-09 | 17% |
-| Memvid | 16570 | Rust | Apache 2.0 | — | 2025-05-27 | 17% |
-| Memori | 17037 | Python | Apache 2.0 | — | 2025-07-24 | 15% |
-| Letta | 24994 | Python | Apache-2.0 | — | 2023-10 | 20% |
+| ai-memory | 17074 | Rust | MIT | ✅ | 2026-05-21 | 32% |
+| Memvid | 17461 | Rust | Apache 2.0 | — | 2025-05-27 | 17% |
+| Memori | 18650 | Python | Apache 2.0 | — | 2025-07-24 | 15% |
+| Letta | 25755 | Python | Apache-2.0 | — | 2023-10 | 20% |
 | TencentDB-AM | 26051 | TypeScript | MIT | — | 2026-04-07 | 17% |
-| agentmemory | 29071 | TypeScript | Apache 2.0 | — | 2026-02-25 | 43% |
-| gbrain | 30471 | TypeScript | MIT | — | 2025-07 | 35% |
-| Supermemory | 31049 | TypeScript | MIT | — | 2024 | 47% |
-| Cognee | 31261 | Python | Apache 2.0 | — | 2023-08-16 | 55% |
-| Graphiti | 31344 | Python | Apache 2.0 | — | 2024-08-08 | 25% |
-| OpenViking | 39075 | Python | AGPL-3.0 | — | 2026-01-05 | 28% |
-| hindsight | 44126 | Python | MIT | — | 2025-10 | 20% |
-| Nanobot | 48717 | Python | MIT | — | 2025-05 | 12% |
-| MemPalace | 59378 | Python | MIT | — | 2026-04-05 | 15% |
-| Mem0 | 66413 | Python | Apache 2.0 | — | 2023-06-20 | 17% |
-| claude-mem | 95072 | TypeScript | Apache 2.0 | — | 2025-08-31 | 27% |
+| agentmemory | 30969 | TypeScript | Apache 2.0 | — | 2026-02-25 | 43% |
+| Supermemory | 32227 | TypeScript | MIT | — | 2024 | 47% |
+| Graphiti | 33632 | Python | Apache 2.0 | — | 2024-08-08 | 25% |
+| Cognee | 34050 | Python | Apache 2.0 | — | 2023-08-16 | 55% |
+| gbrain | 34464 | TypeScript | MIT | — | 2025-07 | 35% |
+| OpenViking | 43791 | Python | AGPL-3.0 | — | 2026-01-05 | 28% |
+| Nanobot | 50828 | Python | MIT | — | 2025-05 | 12% |
+| MemPalace | 60975 | Python | MIT | — | 2026-04-05 | 15% |
+| hindsight | 64262 | Python | MIT | — | 2025-10 | 20% |
+| Mem0 | 70620 | Python | Apache 2.0 | — | 2023-06-20 | 17% |
+| claude-mem | 123199 | TypeScript | Apache 2.0 | — | 2025-08-31 | 27% |
 
 ---
 
@@ -211,10 +211,10 @@
 | gitmem | MCP server (npx) | .gitmem/ + Supabase | MCP | — | — | ✅ | — | 1 | — | — | — | — | ✅ | — | npx install | free |
 | Midas | Local CLI + MCP + SDK | SQLite/SQLCipher | MCP (10 clients), CLI, SDK, LangGraph | — | ✅ | ✅ | ✅ | 3 | ✅ | — | — | ✅ | ✅ | ✅ | uv / pip / npx | free |
 | mnemos | Local CLI + MCP | SQLite (FTS5) | MCP (stdio) + CLI | — | — | ✅ | — | 1 | — | — | — | ✅ | ✅ | — | git clone + make install | free |
-| VIR | Local CLI (npm) | SQLite + Markdown vault | MCP + Hooks + CLI | — | — | ✅ | — | 2 | ✅ | ✅ | — | ✅ | — | ✅ | npm install -g | free |
 | Engram Alpha | Local daemon + IDE plugins + browser UI | SQLite (+ sqlite-vec, FTS5) | MCP + JetBrains plugin + browser | — | ✅ | ✅ | ✅ | 1 | — | — | — | ✅ | ✅ | ✅ | cargo install | free |
-| fidelis | MCP server + hooks | BM25+ChromaDB | MCP + hooks | — | — | ✅ | — | 1 | — | — | — | — | ✅ | — | pip install | free |
 | Fullerenes | Local CLI + MCP | SQLite (graph.db) | MCP | — | — | ✅ | — | 0 | — | — | — | — | — | — | npm install | free |
+| VIR | Local CLI (npm) | SQLite + Markdown vault | MCP + Hooks + CLI | — | — | ✅ | — | 2 | ✅ | ✅ | — | ✅ | — | ✅ | npm install -g | free |
+| fidelis | MCP server + hooks | BM25+ChromaDB | MCP + hooks | — | — | ✅ | — | 1 | — | — | — | — | ✅ | — | pip install | free |
 | Noosphere | Docker Compose (self-host) | PostgreSQL+Redis | Plugin (OpenClaw/Hermes/Opencode/Kilo) + REST API | — | ✅ | ✅ | — | 0 | ✅ | — | — | ✅ | ✅ | ✅ | docker compose up | free |
 | Kage | Local CLI + MCP + plugin | JSON packets in repo (.agent_memory/) | MCP, hooks, CLI | — | ✅ | ✅ | ✅ | 0 | ✅ | — | — | — | ✅ | ✅ | npx -y kage-graph-mcp install | free |
 | Continuity v2 | Local proxy+MCP | SQLite+FTS5+sqlite-vec | Proxy+MCP+Hooks | ✅ | — | ✅ | — | 1 | — | — | — | — | — | — | pip install | free |
@@ -230,12 +230,12 @@
 | MoltBrain | Plugin | ChromaDB+SQLite | Plugin+MCP | — | ✅ | ✅ | ✅ | 1 | — | — | — | — | ✅ | — | npm install | free |
 | YourMemory | Self-hosted MCP | DuckDB/SQLite+pgvector | MCP | — | — | ✅ | — | 1 | — | — | — | — | ✅ | — | pip install | free |
 | Jumbo | Local CLI | Event store + SQLite | CLI + hooks + AGENTS.md | — | ✅ | ✅ | ✅ | 6 | ✅ | ✅ | — | ✅ | ✅ | ✅ | npm install | free |
-| AIPass | Local CLI | ChromaDB+JSON | CLI | — | — | ✅ | — | 1 | — | — | — | — | ✅ | ✅ | pip install | free |
 | icarus | Local Python | Markdown wiki + archive | MCP | — | — | ✅ | — | 1 | — | — | — | — | ✅ | — | pip install | free |
 | MemLayer | Python library | ChromaDB+NetworkX | Library (3 lines) | — | — | ✅ | — | 5 | — | — | — | — | ✅ | — | pip install memlayer | free |
-| shodh-memory | Local binary | Tantivy+FTS5+Vector | MCP | — | — | ✅ | ✅ | 1 | — | — | — | — | ✅ | — | cargo install | free |
 | Memory Palace | Docker / local Python | SQLite+sqlite-vec | MCP+Skills | — | ✅ | ✅ | — | 1 | — | — | — | — | — | — | docker compose | free |
 | Statewave | Self-host (Docker Compose / Helm / bare-metal) | PostgreSQL 14+ with pgvector | REST API / SDKs / MCP | — | ✅ | ✅ | ✅ | 100 | ✅ | — | — | ✅ | ✅ | ✅ | docker compose up -d / pip install statewave | free |
+| AIPass | Local CLI | ChromaDB+JSON | CLI | — | — | ✅ | — | 1 | — | — | — | — | ✅ | ✅ | pip install | free |
+| shodh-memory | Local binary | Tantivy+FTS5+Vector | MCP | — | — | ✅ | ✅ | 1 | — | — | — | — | ✅ | — | cargo install | free |
 | memorix | Python library | FAISS/Qdrant | Python SDK | — | — | ✅ | — | 1 | — | — | — | — | — | — | pip install | free |
 | TeleMem | Library | Vector DB | SDK | — | — | ✅ | — | 1 | — | — | — | — | — | — | pip install | free |
 | Octopoda-OS | Local server | Key-value store | MCP | — | ✅ | ✅ | — | 1 | — | — | — | — | — | ✅ | pip install | free |
@@ -243,19 +243,19 @@
 | MemoMind | Local Python | Local vector DB | MCP | — | ✅ | ✅ | — | 1 | — | — | — | — | — | — | pip install | free |
 | memoir | Plugin (Claude Code, Codex) | Hierarchical paths | Plugin+CLI | — | ✅ | ✅ | — | 1 | — | — | — | — | — | — | pip install | free |
 | vestige | Local binary (22MB) | SQLite + FTS5 + USearch HNSW | MCP | — | ✅ | ✅ | — | 1 | ✅ | — | — | ✅ | ✅ | ✅ | cargo install / npx @vestige/init | free |
-| Memora | MCP server | SQLite+FTS5 | MCP | — | ✅ | ✅ | ✅ | 2 | — | — | — | — | ✅ | — | pip install | free |
 | second-brain | Cloudflare Workers | D1+Vectorize | MCP | — | ✅ | — | — | 1 | — | — | — | — | ✅ | — | one-click deploy | free |
+| Memora | MCP server | SQLite+FTS5 | MCP | — | ✅ | ✅ | ✅ | 2 | — | — | — | — | ✅ | — | pip install | free |
 | stash | Local binary | Postgres+pgvector | MCP | — | — | ✅ | — | 1 | — | — | — | — | — | — | go install | free |
-| context-infra | Local Python | Markdown files | MCP | — | — | ✅ | — | 1 | ✅ | — | — | — | — | — | setup_guide.md | free |
 | Wax | Single file (Apple Silicon) | Single file (frame container) | Library+MCP | — | — | ✅ | — | 1 | — | — | — | — | — | — | swift build | free |
+| context-infra | Local Python | Markdown files | MCP | — | — | ✅ | — | 1 | ✅ | — | — | — | — | — | setup_guide.md | free |
 | deja-vu | Local CLI, single binary | Custom append-only log + postings index | MCP + hooks + CLI + opencode plugin | — | ✅ | ✅ | ✅ | 0 | — | — | — | — | ✅ | ✅ | curl \| sh / brew / npm / go install | free |
-| token-savior | MCP server | SQLite+FTS5+sqlite-vec | MCP | — | ✅ | ✅ | — | 1 | — | — | — | — | — | — | pip install | free |
-| LightMem | Research library | Memory tokens (model) | Library | — | — | ✅ | — | 1 | — | — | — | — | — | — | pip install | free |
 | mem9 | Cloud/Self-host | TiDB Cloud | MCP+Hooks | — | ✅ | ✅ | ✅ | 3 | — | — | — | — | ✅ | ✅ | npx install | freemium |
+| LightMem | Research library | Memory tokens (model) | Library | — | — | ✅ | — | 1 | — | — | — | — | — | — | pip install | free |
+| token-savior | MCP server | SQLite+FTS5+sqlite-vec | MCP | — | ✅ | ✅ | — | 1 | — | — | — | — | — | — | pip install | free |
 | nocturne | Local MCP server | SQLite | MCP | — | ✅ | ✅ | — | 1 | — | — | — | — | — | — | pip install | free |
 | LangMem | Library | Pluggable backends | LangChain/LangGraph | — | — | — | — | 1 | — | — | — | — | — | — | pip install | free |
-| opencode-mem | OpenCode plugin | Local vector DB | Plugin (OpenCode) | — | ✅ | ✅ | — | 1 | — | — | — | — | — | — | npm install | free |
 | mcp-memory-service | Local/Docker/Cloudflare | SQLite-vec+Cloudflare+Milvus | REST(76ep)+MCP+OAuth2+CLI | — | ✅ | ✅ | ✅ | 5 | ✅ | — | — | — | ✅ | ✅ | pip install | free |
+| opencode-mem | OpenCode plugin | Local vector DB | Plugin (OpenCode) | — | ✅ | ✅ | — | 1 | — | — | — | — | — | — | npm install | free |
 | memanto | Local/Cloud | Vector DB | MCP+SaaS | — | — | ✅ | — | 1 | — | — | — | — | — | — | pip install | freemium |
 | memsearch | Local CLI+MCP | Milvus+Markdown | MCP+CLI | — | — | ✅ | — | 9 | — | — | — | — | — | — | pip install | free |
 | MemMachine | Server+SDK | Neo4j+PostgreSQL+pgvector | MCP+SDK | — | ✅ | ✅ | ✅ | 1 | — | — | — | — | ✅ | — | docker compose | free |
@@ -265,27 +265,27 @@
 | memory-lancedb-pro | OpenClaw plugin | LanceDB | OpenClaw plugin | — | — | ✅ | — | 1 | — | — | — | — | — | — | npm install | free |
 | OpenMemory | Self-hosted | Vector DB | REST API+MCP | — | — | ✅ | — | 1 | — | — | — | — | ✅ | — | docker compose | free |
 | m_flow | Local Python | Graph DB | MCP | — | ✅ | ✅ | — | 9 | — | — | — | — | — | — | pip install | free |
-| obsidian-mind | Obsidian vault + npm | Markdown + QMD/SQLite | CLI + MCP | — | ✅ | ✅ | — | 1 | — | — | — | — | — | — | npm install | free |
 | ByteRover | Local CLI / Cloud | SQLite+Context tree | MCP+REPL | — | ✅ | ✅ | — | 20 | — | — | — | — | — | — | npm install -g | freemium |
-| engram | Local bin / Cloud (opt-in) | SQLite+FTS5 | MCP+Hooks (19) | — | ✅ | ✅ | — | 2 | — | — | — | — | ✅ | ✅ | brew install | free |
+| obsidian-mind | Obsidian vault + npm | Markdown + QMD/SQLite | CLI + MCP | — | ✅ | ✅ | — | 1 | — | — | — | — | — | — | npm install | free |
 | Honcho | Server + SDK | Postgres+pgvector | SDK + REST + MCP | — | ✅ | ✅ | ✅ | 3 | — | — | — | — | — | — | docker compose | free |
-| ai-memory | Local binary | Git wiki (md) | MCP+Hooks | — | ✅ | ✅ | — | 1 | — | — | — | — | — | — | ? | free |
+| engram | Local bin / Cloud (opt-in) | SQLite+FTS5 | MCP+Hooks (19) | — | ✅ | ✅ | — | 2 | — | — | — | — | ✅ | ✅ | brew install | free |
 | MemOS | Cloud/Self-host | Neo4j+Qdrant+Redis | API+Plugin | — | ✅ | ✅ | — | 1 | — | — | — | — | — | — | docker compose | freemium |
 | EverOS | Lib/MCP | Vector DB | MCP | — | — | ✅ | — | 1 | — | — | — | — | — | — | ? | free |
 | memU | Library+MCP | Vector DB | MCP+SDK | — | — | ✅ | — | 3 | — | — | — | — | — | — | pip install | free |
+| ai-memory | Local binary | Git wiki (md) | MCP+Hooks | — | ✅ | ✅ | — | 1 | — | — | — | — | — | — | ? | free |
 | Memvid | Lib/Local file | Single .mv2 file | SDK | — | — | ✅ | — | 1 | — | — | — | — | — | — | ? | free |
 | Memori | Cloud / BYODB | Cloud | SDK/MCP | — | ✅ | — | — | 1 | — | — | — | — | — | — | ? | free |
 | Letta | Server + SDK | Postgres + vector + git | SDK + REST | — | ✅ | ✅ | ✅ | 1 | — | — | — | — | — | — | docker compose | free |
 | TencentDB-AM | Plugin (OpenClaw) | SQLite+sqlite-vec | Plugin hooks | — | — | ✅ | — | 1 | — | — | — | — | — | — | ? | free |
 | agentmemory | Local server (npm) | SQLite (0 external DBs) | MCP + Hooks (12) | — | ✅ | ✅ | ✅ | 3 | — | — | — | — | ✅ | ✅ | npm install -g | free |
-| gbrain | Local (PGLite WASM) | PGLite+pgvector | MCP+Hooks | — | ✅ | ✅ | — | 1 | — | — | — | — | ✅ | — | npx install | free |
 | Supermemory | Cloud (Cloudflare Workers) | Hyperdrive (PG)+KV+Vector | MCP+API+Plugins | — | ✅ | — | — | 1 | — | — | — | — | — | — | npx install-mcp | freemium |
-| Cognee | Lib/Cloud | Graph+Vector | MCP+API+Hooks | — | ✅ | ✅ | ✅ | 11 | ✅ | — | — | — | ✅ | ✅ | ? | free |
 | Graphiti | Library | Graph DB | Library | — | — | ✅ | — | 1 | — | — | — | — | — | — | ? | free |
+| Cognee | Lib/Cloud | Graph+Vector | MCP+API+Hooks | — | ✅ | ✅ | ✅ | 11 | ✅ | — | — | — | ✅ | ✅ | ? | free |
+| gbrain | Local (PGLite WASM) | PGLite+pgvector | MCP+Hooks | — | ✅ | ✅ | — | 1 | — | — | — | — | ✅ | — | npx install | free |
 | OpenViking | Self-hosted | Context DB (filesystem paradigm) | API | — | ✅ | ✅ | — | 1 | — | — | — | — | ✅ | ✅ | pip install | free |
-| hindsight | SDK/Cloud | Vector+graph+temporal | Python API+MCP | — | ✅ | ✅ | — | 1 | — | — | — | — | — | — | pip install | freemium |
 | Nanobot | Agent framework | Filesystem | Agent loop | — | — | ✅ | — | 1 | — | — | — | — | ✅ | ✅ | pip install | free |
 | MemPalace | Local CLI | ChromaDB (pluggable) | CLI + MCP | — | — | ✅ | — | 1 | — | — | — | — | ✅ | — | uv tool install | free |
+| hindsight | SDK/Cloud | Vector+graph+temporal | Python API+MCP | — | ✅ | ✅ | — | 1 | — | — | — | — | — | — | pip install | freemium |
 | Mem0 | Lib/Self-host/Cloud | Qdrant | API/SDK | — | ✅ | — | — | 16 | — | — | — | — | — | — | pip install | freemium |
 | claude-mem | Local CLI | SQLite+Chroma | Hooks (5) | — | ✅ | ✅ | — | 1 | — | ✅ | — | — | ✅ | ✅ | npx install | free |
 
@@ -305,10 +305,10 @@
 | gitmem | Learning entry | — | — | ✅ | — | — | — | — | — | — | — | — | — | — | — | 17 |
 | Midas | Memory (verbatim text record) | — | — | — | — | — | — | — | — | ✅ | ✅ | — | ✅ | ✅ | ✅ | 8 |
 | mnemos | Chunk (file#section + line range) | — | — | ✅ | — | — | — | — | — | — | — | — | — | — | — | 8 |
-| VIR | Typed markdown note (pattern/gotcha/decision/tool) | — | — | — | — | — | — | — | — | ✅ | ✅ | — | ✅ | — | — | 8 |
 | Engram Alpha | Typed graph node (8 types) + edge (7 types) | ✅ | — | — | — | — | — | ✅ | ✅ | — | ✅ | — | ✅ | — | ✅ | 8 |
-| fidelis | Verbatim passage | — | — | — | — | — | — | — | — | — | — | — | — | — | — | 3 |
 | Fullerenes | Code symbol node | ✅ | — | — | — | — | — | — | — | — | — | — | — | — | — | 8 |
+| VIR | Typed markdown note (pattern/gotcha/decision/tool) | — | — | — | — | — | — | — | — | ✅ | ✅ | — | ✅ | — | — | 8 |
+| fidelis | Verbatim passage | — | — | — | — | — | — | — | — | — | — | — | — | — | — | 3 |
 | Noosphere | Article (wiki page) | — | — | ✅ | — | — | — | — | ✅ | ✅ | — | — | ✅ | ✅ | ✅ | 15 |
 | Kage | Memory packet (cited, fingerprinted) | ✅ | — | ✅ | — | ✅ | — | — | ✅ | ✅ | ✅ | — | ✅ | ✅ | ✅ | 12 |
 | Continuity v2 | Session entry | — | — | — | — | — | — | — | — | — | — | — | — | — | ✅ | 6 |
@@ -324,12 +324,12 @@
 | MoltBrain | Observation (17 fields) | — | — | — | — | — | — | — | — | — | — | — | — | — | ✅ | 17 |
 | YourMemory | Memory entry (12-14 fields) | ✅ | — | ✅ | — | — | — | — | ✅ | — | — | — | — | — | — | 12 |
 | Jumbo | Memory entity node (11 types) + relation graph edge | ✅ | ✅ | ✅ | — | ✅ | ✅ | ✅ | ✅ | — | — | — | — | ✅ | ✅ | 16 |
-| AIPass | Document entry (10 metadata fields) | — | — | — | — | — | — | — | — | — | — | — | — | ✅ | ✅ | 10 |
 | icarus | Working + session + wiki layers | — | — | — | — | — | — | — | — | — | — | — | — | ✅ | ✅ | 23 |
 | MemLayer | Memory fact | ✅ | — | — | — | — | — | — | — | — | — | — | — | — | — | 6 |
-| shodh-memory | Cognitive entry | ✅ | — | — | — | — | — | — | ✅ | ✅ | — | ✅ | — | ✅ | — | 6 |
 | Memory Palace | Memory entry | — | — | — | — | ✅ | — | — | — | — | — | — | — | ✅ | ✅ | 8 |
 | Statewave | Memory (profile_fact / episode_summary / procedure / artifact_ref) | ✅ | — | — | — | — | — | — | — | ✅ | — | — | ✅ | — | ✅ | 11 |
+| AIPass | Document entry (10 metadata fields) | — | — | — | — | — | — | — | — | — | — | — | — | ✅ | ✅ | 10 |
+| shodh-memory | Cognitive entry | ✅ | — | — | — | — | — | — | ✅ | ✅ | — | ✅ | — | ✅ | — | 6 |
 | memorix | Vector entry | — | — | — | — | — | — | — | — | — | — | — | — | — | — | 6 |
 | TeleMem | Memory entry | — | — | — | — | — | — | — | — | — | — | — | — | — | — | 7 |
 | Octopoda-OS | Memory entry | — | — | — | — | — | — | — | — | — | — | — | — | — | — | 5 |
@@ -337,19 +337,19 @@
 | MemoMind | Memory entry | ✅ | — | ✅ | — | — | — | — | — | — | — | — | — | — | — | 6 |
 | memoir | Hierarchical memory node | ✅ | — | — | — | — | — | — | — | — | — | — | — | ✅ | ✅ | 5 |
 | vestige | Cognitive memory unit | — | — | ✅ | — | ✅ | — | — | — | — | — | — | ✅ | — | — | 27 |
-| Memora | Memory entry (hierarchical) | — | — | ✅ | — | — | — | — | — | — | — | — | — | — | — | 8 |
 | second-brain | Memory entry (8 fields) | — | — | ✅ | — | — | — | — | — | ✅ | — | — | — | — | — | 8 |
+| Memora | Memory entry (hierarchical) | — | — | ✅ | — | — | — | — | — | — | — | — | — | — | — | 8 |
 | stash | Episode + Fact + Context | ✅ | — | — | — | — | — | — | ✅ | — | — | — | ✅ | ✅ | — | 7 |
-| context-infra | Context entry | — | — | — | — | — | — | — | — | — | — | — | — | ✅ | — | 4 |
 | Wax | Frame entry | ✅ | — | — | — | — | — | — | — | — | — | — | — | — | — | 6 |
+| context-infra | Context entry | — | — | — | — | — | — | — | — | — | — | — | — | ✅ | — | 4 |
 | deja-vu | Message record (verbatim transcript text, redacted) | — | — | ✅ | — | — | — | — | — | ✅ | ✅ | — | ✅ | ✅ | ✅ | 6 |
-| token-savior | Observation (18+ fields) | — | — | — | — | — | — | — | — | — | — | — | — | — | — | 14 |
-| LightMem | Memory token | — | — | — | — | — | — | — | — | — | — | — | — | — | — | 3 |
 | mem9 | Memory entry (14 fields) | — | — | ✅ | — | — | — | — | — | ✅ | — | — | ✅ | — | — | 14 |
+| LightMem | Memory token | — | — | — | — | — | — | — | — | — | — | — | — | — | — | 3 |
+| token-savior | Observation (18+ fields) | — | — | — | — | — | — | — | — | — | — | — | — | — | — | 14 |
 | nocturne | Memory entry | — | — | — | — | ✅ | — | — | — | — | — | — | — | — | ✅ | 5 |
 | LangMem | Memory namespace | — | — | — | — | — | — | — | — | — | — | — | — | — | — | 3 |
-| opencode-mem | Vector entry | — | — | — | — | — | — | — | — | ✅ | — | — | — | — | — | 10 |
 | mcp-memory-service | Memory (text+metadata) | ✅ | — | ✅ | — | — | ✅ | ✅ | ✅ | ✅ | — | ✅ | ✅ | — | ✅ | 28 |
+| opencode-mem | Vector entry | — | — | — | — | — | — | — | — | ✅ | — | — | — | — | — | 10 |
 | memanto | Memory (13 types) | — | — | — | — | — | — | — | — | ✅ | — | — | — | — | ✅ | 6 |
 | memsearch | Text chunk (no learning abstraction) | — | — | — | — | — | — | — | — | — | — | — | — | — | — | 9 |
 | MemMachine | Memory (3 layers) | ✅ | — | — | — | — | — | — | ✅ | ✅ | — | — | — | ✅ | — | 10 |
@@ -359,27 +359,27 @@
 | memory-lancedb-pro | Memory entry (L0-L2) | — | — | — | — | — | — | — | — | — | — | — | — | ✅ | — | 17 |
 | OpenMemory | Memory (5 sectors) | — | — | — | — | — | — | — | — | — | — | ✅ | — | ✅ | ✅ | 13 |
 | m_flow | Graph node (4-layer cone) | ✅ | — | — | — | — | — | — | — | — | — | — | — | ✅ | — | 8 |
-| obsidian-mind | Markdown note (wiki) | — | — | — | — | — | — | — | — | — | — | — | — | — | — | 4 |
 | ByteRover | Context node (tree) | — | — | ✅ | — | — | — | — | — | — | — | — | — | — | ✅ | 6 |
-| engram | Memory (What/Why/Where/Learned) | — | — | ✅ | — | — | — | — | ✅ | — | — | — | ✅ | — | ✅ | 6 |
+| obsidian-mind | Markdown note (wiki) | — | — | — | — | — | — | — | — | — | — | — | — | — | — | 4 |
 | Honcho | User-scoped memory | ✅ | — | — | — | — | — | — | ✅ | — | — | — | — | — | — | 5 |
-| ai-memory | Wiki page (md) | — | — | — | — | — | — | — | — | — | — | — | — | ✅ | ✅ | 10 |
+| engram | Memory (What/Why/Where/Learned) | — | — | ✅ | — | — | — | — | ✅ | — | — | — | ✅ | — | ✅ | 6 |
 | MemOS | MemCube | — | — | — | — | — | — | — | — | — | — | — | — | ✅ | ✅ | 19 |
 | EverOS | Memory entry | — | — | — | — | — | — | — | — | — | — | — | — | — | — | 8 |
 | memU | MemoryItem (3 tiers) | ✅ | — | — | — | — | — | — | — | — | — | — | — | ✅ | — | 8 |
+| ai-memory | Wiki page (md) | — | — | — | — | — | — | — | — | — | — | — | — | ✅ | ✅ | 10 |
 | Memvid | Smart Frame | ✅ | — | ✅ | — | — | — | — | — | — | — | — | — | ✅ | ✅ | 9 |
 | Memori | Memory entry | — | — | — | — | — | — | — | — | — | — | — | — | — | — | 6 |
 | Letta | Memory block | — | — | — | — | — | — | — | — | — | — | — | — | ✅ | ✅ | 10 |
 | TencentDB-AM | Atom/Scenario/Persona | — | — | — | — | — | — | — | — | — | — | — | — | ✅ | — | 12 |
 | agentmemory | Memory entry (structured, confidence-scored) | ✅ | — | — | — | — | — | — | — | — | — | — | — | ✅ | — | 8 |
-| gbrain | Memory entry | ✅ | — | — | — | — | — | — | ✅ | ✅ | — | — | ✅ | ✅ | — | 12 |
 | Supermemory | Memory entry (versioned, ~23 fields) | ✅ | — | ✅ | — | — | — | — | ✅ | ✅ | — | — | ✅ | ✅ | ✅ | 23 |
-| Cognee | Fact (graph+vec) | ✅ | ✅ | ✅ | — | — | — | — | — | ✅ | — | — | ✅ | ✅ | ✅ | 14 |
 | Graphiti | Fact (graph node) | ✅ | — | — | — | — | — | — | — | — | — | — | — | ✅ | ✅ | 8 |
+| Cognee | Fact (graph+vec) | ✅ | ✅ | ✅ | — | — | — | — | — | ✅ | — | — | ✅ | ✅ | ✅ | 14 |
+| gbrain | Memory entry | ✅ | — | — | — | — | — | — | ✅ | ✅ | — | — | ✅ | ✅ | — | 12 |
 | OpenViking | Context node (filesystem tree) | — | — | — | — | — | — | — | ✅ | — | — | — | — | ✅ | — | 6 |
-| hindsight | Memory entry | ✅ | — | ✅ | — | — | — | — | ✅ | — | — | — | — | — | ✅ | 7 |
 | Nanobot | Dream memory entry | — | — | — | — | — | — | — | ✅ | — | — | — | — | — | ✅ | 7 |
 | MemPalace | Verbatim text (no summarization) | ✅ | — | — | — | — | — | — | — | — | — | — | — | — | — | 5 |
+| hindsight | Memory entry | ✅ | — | ✅ | — | — | — | — | ✅ | — | — | — | — | — | ✅ | 7 |
 | Mem0 | Memory (text) | ✅ | — | — | — | — | — | — | — | — | — | — | — | — | — | 7 |
 | claude-mem | Observation (text) | — | — | — | — | — | — | — | — | — | — | — | — | — | — | 4 |
 
@@ -399,10 +399,10 @@
 | gitmem | ✅ | ✅ | — | — | — | — | — | — | 2 | 1 |
 | Midas | ✅ | ✅ | ✅ | — | — | — | ✅ | ✅ | 3 | 1 |
 | mnemos | ✅ | ✅ | ✅ | — | — | ✅ | ✅ | — | 4 | 1 |
-| VIR | ✅ | ✅ | — | — | — | — | — | ✅ | 3 | 2 |
 | Engram Alpha | ✅ | ✅ | ✅ | — | — | — | ✅ | — | 5 | 1 |
-| fidelis | ✅ | ✅ | — | — | — | — | — | — | 2 | 1 |
 | Fullerenes | ✅ | — | — | — | ✅ | — | — | — | 9 | 1 |
+| VIR | ✅ | ✅ | — | — | — | — | — | ✅ | 3 | 2 |
+| fidelis | ✅ | ✅ | — | — | — | — | — | — | 2 | 1 |
 | Noosphere | ✅ | ✅ | ✅ | — | — | — | — | — | 2 | 2 |
 | Kage | ✅ | ✅ | ✅ | — | ✅ | — | ✅ | ✅ | 4 | 3 |
 | Continuity v2 | ✅ | ✅ | — | — | — | — | — | — | 2 | 2 |
@@ -418,12 +418,12 @@
 | MoltBrain | ✅ | ✅ | — | — | — | — | — | ✅ | 2 | 1 |
 | YourMemory | ✅ | ✅ | ✅ | — | — | — | — | — | 4 | 1 |
 | Jumbo | ✅ | — | — | — | — | — | ✅ | — | 6 | 5 |
-| AIPass | — | ✅ | — | — | — | — | — | ✅ | 3 | 1 |
 | icarus | ✅ | ✅ | ✅ | — | — | — | — | — | 4 | 1 |
 | MemLayer | ✅ | ✅ | ✅ | — | — | — | — | — | 3 | 1 |
-| shodh-memory | ✅ | ✅ | ✅ | — | — | — | ✅ | — | 1 | 1 |
 | Memory Palace | ✅ | ✅ | ✅ | — | — | — | — | — | 3 | 1 |
 | Statewave | ✅ | ✅ | ✅ | — | — | — | ✅ | ✅ | 4 | 4 |
+| AIPass | — | ✅ | — | — | — | — | — | ✅ | 3 | 1 |
+| shodh-memory | ✅ | ✅ | ✅ | — | — | — | ✅ | — | 1 | 1 |
 | memorix | — | ✅ | — | — | — | — | — | — | 2 | 1 |
 | TeleMem | — | ✅ | — | — | — | — | — | — | 1 | 1 |
 | Octopoda-OS | — | ✅ | — | — | — | — | — | — | 3 | 1 |
@@ -431,19 +431,19 @@
 | MemoMind | ✅ | ✅ | ✅ | — | — | — | — | ✅ | 2 | 3 |
 | memoir | ✅ | — | — | — | — | — | — | ✅ | 2 | 1 |
 | vestige | ✅ | ✅ | ✅ | — | — | — | ✅ | ✅ | 7 | 3 |
-| Memora | ✅ | ✅ | ✅ | — | — | — | — | ✅ | 4 | 1 |
 | second-brain | — | ✅ | — | — | — | — | — | — | 4 | 1 |
+| Memora | ✅ | ✅ | ✅ | — | — | — | — | ✅ | 4 | 1 |
 | stash | — | ✅ | — | — | — | — | ✅ | — | 1 | 1 |
-| context-infra | ✅ | ✅ | — | — | — | — | — | — | 2 | 1 |
 | Wax | ✅ | ✅ | ✅ | — | — | — | ✅ | — | 1 | 1 |
+| context-infra | ✅ | ✅ | — | — | — | — | — | — | 2 | 1 |
 | deja-vu | ✅ | ✅ | ✅ | — | — | — | ✅ | ✅ | 6 | 13 |
-| token-savior | ✅ | ✅ | ✅ | — | ✅ | — | — | — | 6 | 1 |
-| LightMem | — | — | — | — | — | — | — | — | 1 | 1 |
 | mem9 | ✅ | ✅ | ✅ | — | — | — | — | — | 3 | 1 |
+| LightMem | — | — | — | — | — | — | — | — | 1 | 1 |
+| token-savior | ✅ | ✅ | ✅ | — | ✅ | — | — | — | 6 | 1 |
 | nocturne | ✅ | — | — | — | — | — | — | — | 1 | 1 |
 | LangMem | — | ✅ | — | — | — | — | — | — | 1 | 1 |
-| opencode-mem | — | ✅ | — | — | — | — | — | ✅ | 3 | 1 |
 | mcp-memory-service | ✅ | ✅ | ✅ | — | — | — | ✅ | ✅ | 7 | 6 |
+| opencode-mem | — | ✅ | — | — | — | — | — | ✅ | 3 | 1 |
 | memanto | — | ✅ | — | — | — | — | — | ✅ | 5 | 1 |
 | memsearch | ✅ | ✅ | ✅ | — | — | — | — | — | 3 | 1 |
 | MemMachine | — | ✅ | ✅ | — | — | — | — | — | 2 | 1 |
@@ -453,27 +453,27 @@
 | memory-lancedb-pro | ✅ | ✅ | ✅ | — | — | — | — | — | 3 | 1 |
 | OpenMemory | — | ✅ | — | — | — | — | — | ✅ | 2 | 1 |
 | m_flow | ✅ | ✅ | ✅ | ✅ | — | — | — | — | 5 | 1 |
-| obsidian-mind | ✅ | ✅ | — | — | — | — | — | — | 2 | 1 |
 | ByteRover | ✅ | — | — | — | — | — | — | — | 1 | 1 |
-| engram | ✅ | — | — | — | — | — | — | ✅ | 4 | 2 |
+| obsidian-mind | ✅ | ✅ | — | — | — | — | — | — | 2 | 1 |
 | Honcho | ✅ | ✅ | — | — | — | — | — | — | 3 | 1 |
-| ai-memory | ✅ | ✅ | — | — | — | — | — | — | 3 | 1 |
+| engram | ✅ | — | — | — | — | — | — | ✅ | 4 | 2 |
 | MemOS | ✅ | ✅ | ✅ | — | — | — | — | — | 3 | 1 |
 | EverOS | ✅ | ✅ | ✅ | — | — | — | — | — | 1 | 1 |
 | memU | — | ✅ | — | — | — | — | — | — | 1 | 1 |
+| ai-memory | ✅ | ✅ | — | — | — | — | — | — | 3 | 1 |
 | Memvid | ✅ | ✅ | ✅ | — | — | — | — | ✅ | 1 | 1 |
 | Memori | ✅ | ✅ | — | — | — | — | — | — | 1 | 1 |
 | Letta | ✅ | ✅ | — | — | — | — | — | — | 2 | 1 |
 | TencentDB-AM | ✅ | ✅ | ✅ | — | — | — | — | — | 1 | 1 |
 | agentmemory | ✅ | ✅ | ✅ | — | — | — | — | — | 3 | 1 |
-| gbrain | ✅ | ✅ | ✅ | — | — | — | — | — | 2 | 1 |
 | Supermemory | ✅ | ✅ | ✅ | — | — | — | — | — | 3 | 2 |
-| Cognee | ✅ | ✅ | — | — | ✅ | — | ✅ | ✅ | 8 | 4 |
 | Graphiti | ✅ | ✅ | ✅ | — | — | — | — | — | 2 | 1 |
+| Cognee | ✅ | ✅ | — | — | ✅ | — | ✅ | ✅ | 8 | 4 |
+| gbrain | ✅ | ✅ | ✅ | — | — | — | — | — | 2 | 1 |
 | OpenViking | ✅ | ✅ | ✅ | — | — | — | — | — | 3 | 3 |
-| hindsight | ✅ | ✅ | ✅ | — | — | — | — | — | 4 | 1 |
 | Nanobot | — | — | — | — | — | — | — | — | 1 | 2 |
 | MemPalace | — | ✅ | ✅ | — | — | — | — | — | 1 | 2 |
+| hindsight | ✅ | ✅ | ✅ | — | — | — | — | — | 4 | 1 |
 | Mem0 | ✅ | ✅ | ✅ | — | — | — | — | — | 1 | 1 |
 | claude-mem | ✅ | ✅ | — | — | — | — | — | ✅ | 3 | 1 |
 
@@ -493,10 +493,10 @@
 | gitmem | — | — | — | — | — | — | ✅ |
 | Midas | ✅ | ✅ | ✅ | — | — | ✅ | ✅ |
 | mnemos | — | — | — | — | — | — | ✅ |
-| VIR | — | ✅ | ✅ | — | — | ✅ | ✅ |
 | Engram Alpha | ✅ | ✅ | ✅ | — | ✅ | ✅ | ✅ |
-| fidelis | — | — | — | — | — | — | — |
 | Fullerenes | — | — | — | — | — | — | — |
+| VIR | — | ✅ | ✅ | — | — | ✅ | ✅ |
+| fidelis | — | — | — | — | — | — | — |
 | Noosphere | — | ✅ | ✅ | — | ✅ | ✅ | ✅ |
 | Kage | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Continuity v2 | — | — | — | — | — | — | — |
@@ -512,12 +512,12 @@
 | MoltBrain | — | — | — | — | — | — | — |
 | YourMemory | ✅ | ✅ | ✅ | — | — | — | — |
 | Jumbo | — | ✅ | ✅ | ✅ | ✅ | — | ✅ |
-| AIPass | ✅ | ✅ | — | — | — | — | — |
 | icarus | — | ✅ | — | — | — | — | ✅ |
 | MemLayer | ✅ | — | — | — | — | — | — |
-| shodh-memory | ✅ | — | — | — | — | — | ✅ |
 | Memory Palace | ✅ | — | — | — | — | — | ✅ |
 | Statewave | ✅ | ✅ | ✅ | — | ✅ | — | ✅ |
+| AIPass | ✅ | ✅ | — | — | — | — | — |
+| shodh-memory | ✅ | — | — | — | — | — | ✅ |
 | memorix | — | ✅ | — | — | — | — | ✅ |
 | TeleMem | — | — | — | — | — | — | — |
 | Octopoda-OS | — | — | — | — | — | — | ✅ |
@@ -525,19 +525,19 @@
 | MemoMind | — | ✅ | — | — | — | — | ✅ |
 | memoir | — | ✅ | — | — | — | — | — |
 | vestige | ✅ | ✅ | ✅ | — | — | — | ✅ |
-| Memora | — | ✅ | ✅ | — | — | — | ✅ |
 | second-brain | ✅ | ✅ | ✅ | — | ✅ | — | ✅ |
+| Memora | — | ✅ | ✅ | — | — | — | ✅ |
 | stash | ✅ | — | — | — | ✅ | — | ✅ |
-| context-infra | — | — | — | — | — | — | — |
 | Wax | — | — | — | — | — | — | — |
+| context-infra | — | — | — | — | — | — | — |
 | deja-vu | ✅ | ✅ | — | — | — | ✅ | ✅ |
-| token-savior | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| LightMem | — | — | — | — | — | — | — |
 | mem9 | — | ✅ | — | — | — | — | ✅ |
+| LightMem | — | — | — | — | — | — | — |
+| token-savior | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | nocturne | — | — | — | — | — | — | — |
 | LangMem | — | — | — | — | — | — | — |
-| opencode-mem | — | — | — | — | — | — | ✅ |
 | mcp-memory-service | ✅ | ✅ | ✅ | — | ✅ | — | ✅ |
+| opencode-mem | — | — | — | — | — | — | ✅ |
 | memanto | — | ✅ | — | — | — | — | — |
 | memsearch | — | — | — | — | — | — | — |
 | MemMachine | — | — | — | — | — | — | ✅ |
@@ -547,27 +547,27 @@
 | memory-lancedb-pro | ✅ | — | — | — | — | — | — |
 | OpenMemory | ✅ | — | — | — | — | — | ✅ |
 | m_flow | — | — | — | — | — | — | — |
-| obsidian-mind | — | — | — | — | — | — | — |
 | ByteRover | ✅ | ✅ | — | — | — | — | — |
-| engram | — | ✅ | ✅ | — | — | — | ✅ |
+| obsidian-mind | — | — | — | — | — | — | — |
 | Honcho | — | — | — | — | — | — | — |
-| ai-memory | ✅ | ✅ | — | — | — | — | — |
+| engram | — | ✅ | ✅ | — | — | — | ✅ |
 | MemOS | — | ✅ | — | — | — | — | ✅ |
 | EverOS | — | — | — | — | — | — | ✅ |
 | memU | — | — | — | — | — | — | ✅ |
+| ai-memory | ✅ | ✅ | — | — | — | — | — |
 | Memvid | — | — | — | — | — | — | — |
 | Memori | — | — | — | — | — | — | — |
 | Letta | — | — | — | — | — | — | ✅ |
 | TencentDB-AM | — | — | — | — | — | — | — |
 | agentmemory | ✅ | ✅ | — | — | — | — | ✅ |
-| gbrain | — | ✅ | ✅ | — | — | — | ✅ |
 | Supermemory | ✅ | ✅ | ✅ | — | ✅ | — | ✅ |
-| Cognee | ✅ | ✅ | ✅ | — | — | — | ✅ |
 | Graphiti | — | ✅ | — | — | — | — | ✅ |
+| Cognee | ✅ | ✅ | ✅ | — | — | — | ✅ |
+| gbrain | — | ✅ | ✅ | — | — | — | ✅ |
 | OpenViking | — | — | — | — | — | — | — |
-| hindsight | — | — | — | — | — | — | — |
 | Nanobot | — | — | — | — | — | — | — |
 | MemPalace | — | — | — | — | — | — | — |
+| hindsight | — | — | — | — | — | — | — |
 | Mem0 | — | — | — | — | — | — | ✅ |
 | claude-mem | — | — | — | — | — | — | — |
 
@@ -587,10 +587,10 @@
 | gitmem | — | — | — | — | — | — | — | — |
 | Midas | — | — | ✅ | ✅ | ✅ | — | ✅ | — |
 | mnemos | — | ✅ | — | — | — | — | — | — |
-| VIR | ✅ | ✅ | ✅ | ✅ | ✅ | — | — | — |
 | Engram Alpha | — | — | ✅ | ✅ | — | — | — | — |
-| fidelis | — | — | — | — | — | — | — | — |
 | Fullerenes | ✅ | — | — | — | — | — | — | — |
+| VIR | ✅ | ✅ | ✅ | ✅ | ✅ | — | — | — |
+| fidelis | — | — | — | — | — | — | — | — |
 | Noosphere | ✅ | — | ✅ | ✅ | ✅ | ✅ | — | — |
 | Kage | ✅ | ✅ | ✅ | ✅ | ✅ | — | — | — |
 | Continuity v2 | ✅ | — | — | — | — | ✅ | — | — |
@@ -606,12 +606,12 @@
 | MoltBrain | ✅ | — | — | — | ✅ | — | — | — |
 | YourMemory | — | — | ✅ | — | — | — | — | — |
 | Jumbo | — | ✅ | ✅ | ✅ | ✅ | ✅ | — | — |
-| AIPass | ✅ | ✅ | ✅ | ✅ | ✅ | — | — | ✅ |
 | icarus | — | — | — | — | — | — | — | — |
 | MemLayer | ✅ | — | ✅ | — | — | — | — | — |
-| shodh-memory | ✅ | — | ✅ | — | — | — | — | — |
 | Memory Palace | — | — | ✅ | — | — | ✅ | — | — |
 | Statewave | ✅ | ✅ | ✅ | ✅ | ✅ | — | ✅ | — |
+| AIPass | ✅ | ✅ | ✅ | ✅ | ✅ | — | — | ✅ |
+| shodh-memory | ✅ | — | ✅ | — | — | — | — | — |
 | memorix | — | — | — | — | — | — | — | — |
 | TeleMem | ✅ | — | ✅ | — | — | — | — | — |
 | Octopoda-OS | ✅ | — | ✅ | — | — | — | — | — |
@@ -619,19 +619,19 @@
 | MemoMind | ✅ | — | ✅ | ✅ | — | — | — | — |
 | memoir | ✅ | — | — | — | — | — | — | — |
 | vestige | — | — | ✅ | ✅ | — | ✅ | — | — |
-| Memora | — | ✅ | ✅ | — | — | — | — | — |
 | second-brain | — | — | ✅ | ✅ | — | — | — | — |
+| Memora | — | ✅ | ✅ | — | — | — | — | — |
 | stash | ✅ | — | ✅ | ✅ | — | ✅ | ✅ | — |
-| context-infra | ✅ | ✅ | — | ✅ | ✅ | — | ✅ | ✅ |
 | Wax | — | — | — | — | — | — | — | — |
+| context-infra | ✅ | ✅ | — | ✅ | ✅ | — | ✅ | ✅ |
 | deja-vu | — | ✅ | ✅ | — | — | — | ✅ | — |
-| token-savior | ✅ | — | ✅ | — | — | — | — | ✅ |
-| LightMem | — | — | — | — | — | — | — | — |
 | mem9 | ✅ | — | — | — | — | — | — | — |
+| LightMem | — | — | — | — | — | — | — | — |
+| token-savior | ✅ | — | ✅ | — | — | — | — | ✅ |
 | nocturne | — | — | — | — | — | — | — | — |
 | LangMem | ✅ | — | — | — | — | — | — | — |
-| opencode-mem | — | — | ✅ | — | — | — | — | ✅ |
 | mcp-memory-service | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | — |
+| opencode-mem | — | — | ✅ | — | — | — | — | ✅ |
 | memanto | ✅ | — | — | — | — | — | — | — |
 | memsearch | ✅ | — | ✅ | — | — | — | — | — |
 | MemMachine | ✅ | ✅ | ✅ | — | — | — | — | ✅ |
@@ -641,27 +641,27 @@
 | memory-lancedb-pro | ✅ | — | — | — | — | — | — | — |
 | OpenMemory | — | — | — | — | — | — | — | — |
 | m_flow | ✅ | — | ✅ | — | — | — | — | — |
-| obsidian-mind | — | — | — | — | — | — | — | — |
 | ByteRover | ✅ | ✅ | ✅ | — | — | — | — | — |
-| engram | — | — | ✅ | — | — | — | — | — |
+| obsidian-mind | — | — | — | — | — | — | — | — |
 | Honcho | ✅ | — | — | — | ✅ | — | — | ✅ |
-| ai-memory | ✅ | — | — | — | ✅ | — | — | — |
+| engram | — | — | ✅ | — | — | — | — | — |
 | MemOS | ✅ | ✅ | ✅ | ✅ | — | — | — | — |
 | EverOS | ✅ | — | — | — | ✅ | ✅ | — | ✅ |
 | memU | ✅ | ✅ | — | — | — | — | — | — |
+| ai-memory | ✅ | — | — | — | ✅ | — | — | — |
 | Memvid | — | — | — | — | — | — | — | — |
 | Memori | ✅ | — | — | — | — | — | — | — |
 | Letta | ✅ | — | — | — | — | — | — | ✅ |
 | TencentDB-AM | ✅ | — | ✅ | — | — | — | — | ✅ |
 | agentmemory | ✅ | — | ✅ | — | — | — | — | — |
-| gbrain | ✅ | — | ✅ | ✅ | — | — | — | — |
 | Supermemory | ✅ | ✅ | ✅ | ✅ | ✅ | — | — | ✅ |
-| Cognee | ✅ | — | ✅ | ✅ | ✅ | — | — | ✅ |
 | Graphiti | ✅ | — | ✅ | — | ✅ | ✅ | — | — |
+| Cognee | ✅ | — | ✅ | ✅ | ✅ | — | — | ✅ |
+| gbrain | ✅ | — | ✅ | ✅ | — | — | — | — |
 | OpenViking | ✅ | ✅ | ✅ | — | — | — | — | — |
-| hindsight | ✅ | — | — | — | — | — | — | — |
 | Nanobot | ✅ | — | — | — | ✅ | — | — | — |
 | MemPalace | ✅ | — | — | — | — | — | — | — |
+| hindsight | ✅ | — | — | — | — | — | — | — |
 | Mem0 | ✅ | — | — | — | — | — | — | — |
 | claude-mem | ✅ | — | — | — | — | — | — | — |
 
@@ -681,10 +681,10 @@
 | gitmem | ✅ | ✅ | — | — | — | ✅ | ✅ | — | — | — | — |
 | Midas | ✅ | ✅ | — | ✅ | — | ✅ | ✅ | — | — | — | — |
 | mnemos | ✅ | — | — | — | — | — | — | — | — | — | — |
-| VIR | ✅ | — | — | — | — | — | — | — | — | — | — |
 | Engram Alpha | ✅ | ✅ | ✅ | ✅ | — | ✅ | ✅ | — | — | — | ✅ |
-| fidelis | ✅ | — | — | — | — | — | — | — | — | — | — |
 | Fullerenes | ✅ | ✅ | — | — | — | ✅ | — | — | — | — | — |
+| VIR | ✅ | — | — | — | — | — | — | — | — | — | — |
+| fidelis | ✅ | — | — | — | — | — | — | — | — | — | — |
 | Noosphere | — | ✅ | ✅ | — | — | — | — | ✅ | ✅ | — | — |
 | Kage | ✅ | ✅ | ✅ | ✅ | — | ✅ | ✅ | — | — | — | — |
 | Continuity v2 | ✅ | — | — | — | — | — | — | — | — | — | — |
@@ -700,12 +700,12 @@
 | MoltBrain | ✅ | — | — | — | — | — | — | ✅ | — | — | — |
 | YourMemory | ✅ | — | ✅ | — | — | ✅ | ✅ | — | — | — | — |
 | Jumbo | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | — | — | — | — | — |
-| AIPass | ✅ | ✅ | — | — | — | — | — | — | — | — | — |
 | icarus | ✅ | — | — | — | — | ✅ | — | — | — | — | — |
 | MemLayer | — | — | — | — | — | — | — | — | — | — | — |
-| shodh-memory | ✅ | — | — | — | — | ✅ | — | — | — | — | — |
 | Memory Palace | ✅ | ✅ | ✅ | ✅ | — | ✅ | ✅ | — | — | — | ✅ |
 | Statewave | ✅ | — | — | — | ✅ | ✅ | — | — | — | — | — |
+| AIPass | ✅ | ✅ | — | — | — | — | — | — | — | — | — |
+| shodh-memory | ✅ | — | — | — | — | ✅ | — | — | — | — | — |
 | memorix | — | — | — | — | — | — | — | — | — | — | — |
 | TeleMem | — | — | — | — | — | — | — | — | — | — | — |
 | Octopoda-OS | ✅ | — | — | — | — | — | — | ✅ | — | — | — |
@@ -713,19 +713,19 @@
 | MemoMind | ✅ | — | — | — | — | — | — | — | — | — | — |
 | memoir | ✅ | ✅ | — | — | — | — | — | — | — | — | — |
 | vestige | ✅ | ✅ | ✅ | — | ✅ | ✅ | ✅ | — | — | — | — |
-| Memora | ✅ | ✅ | — | — | — | — | — | — | — | — | — |
 | second-brain | ✅ | — | — | — | — | ✅ | — | — | — | — | — |
+| Memora | ✅ | ✅ | — | — | — | — | — | — | — | — | — |
 | stash | ✅ | — | ✅ | — | — | ✅ | ✅ | — | — | — | — |
-| context-infra | ✅ | — | ✅ | — | — | ✅ | — | — | — | — | — |
 | Wax | ✅ | — | — | — | — | ✅ | ✅ | — | — | — | — |
+| context-infra | ✅ | — | ✅ | — | — | ✅ | — | — | — | — | — |
 | deja-vu | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | — | ✅ | ✅ | ✅ | ✅ |
-| token-savior | ✅ | — | — | — | — | — | — | — | — | — | — |
-| LightMem | — | — | — | — | — | — | — | — | — | — | — |
 | mem9 | ✅ | ✅ | ✅ | — | — | — | — | ✅ | ✅ | — | — |
+| LightMem | — | — | — | — | — | — | — | — | — | — | — |
+| token-savior | ✅ | — | — | — | — | — | — | — | — | — | — |
 | nocturne | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | — | — | ✅ |
 | LangMem | — | — | — | — | — | — | — | — | — | — | — |
-| opencode-mem | — | — | ✅ | — | — | — | — | — | — | — | — |
 | mcp-memory-service | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | — | — | — |
+| opencode-mem | — | — | ✅ | — | — | — | — | — | — | — | — |
 | memanto | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | — | — |
 | memsearch | ✅ | ✅ | ✅ | — | — | — | — | ✅ | — | — | — |
 | MemMachine | ✅ | — | — | — | — | ✅ | — | ✅ | — | — | — |
@@ -735,27 +735,27 @@
 | memory-lancedb-pro | ✅ | — | — | — | — | — | — | ✅ | — | — | — |
 | OpenMemory | ✅ | ✅ | — | — | ✅ | ✅ | ✅ | — | — | — | ✅ |
 | m_flow | ✅ | — | — | — | — | ✅ | — | ✅ | — | — | — |
-| obsidian-mind | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | — | — | ✅ |
 | ByteRover | ✅ | ✅ | — | — | — | ✅ | ✅ | — | — | — | — |
-| engram | ✅ | ✅ | ✅ | ✅ | — | ✅ | ✅ | — | — | ✅ | ✅ |
+| obsidian-mind | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | — | — | ✅ |
 | Honcho | ✅ | — | — | — | — | — | — | — | — | — | — |
-| ai-memory | ✅ | ✅ | ✅ | ✅ | — | ✅ | — | ✅ | — | ✅ | ✅ |
+| engram | ✅ | ✅ | ✅ | ✅ | — | ✅ | ✅ | — | — | ✅ | ✅ |
 | MemOS | — | — | — | — | — | — | — | ✅ | ✅ | — | — |
 | EverOS | ✅ | — | — | ✅ | — | ✅ | — | ✅ | — | — | — |
 | memU | ✅ | — | — | — | — | — | — | ✅ | — | — | — |
+| ai-memory | ✅ | ✅ | ✅ | ✅ | — | ✅ | — | ✅ | — | ✅ | ✅ |
 | Memvid | — | — | — | — | — | — | — | — | — | — | — |
 | Memori | ✅ | — | — | — | — | ✅ | — | ✅ | ✅ | — | — |
 | Letta | ✅ | — | — | — | — | — | — | — | — | — | — |
 | TencentDB-AM | — | — | — | — | — | — | — | ✅ | ✅ | — | — |
 | agentmemory | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | — | ✅ | ✅ | ✅ | ✅ |
-| gbrain | ✅ | — | — | — | — | ✅ | — | ✅ | ✅ | — | — |
 | Supermemory | ✅ | — | ✅ | — | — | ✅ | ✅ | ✅ | ✅ | — | — |
-| Cognee | ✅ | ✅ | ✅ | — | — | ✅ | — | ✅ | ✅ | — | — |
 | Graphiti | ✅ | — | — | — | — | ✅ | — | — | — | — | — |
+| Cognee | ✅ | ✅ | ✅ | — | — | ✅ | — | ✅ | ✅ | — | — |
+| gbrain | ✅ | — | — | — | — | ✅ | — | ✅ | ✅ | — | — |
 | OpenViking | ✅ | ✅ | — | — | — | — | — | ✅ | ✅ | — | — |
-| hindsight | ✅ | — | — | — | — | — | — | — | — | — | — |
 | Nanobot | — | — | — | — | — | — | — | — | — | — | — |
 | MemPalace | ✅ | — | — | ✅ | — | — | — | — | — | — | — |
+| hindsight | ✅ | — | — | — | — | — | — | — | — | — | — |
 | Mem0 | ✅ | — | — | — | — | ✅ | — | — | — | — | — |
 | claude-mem | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | — | ✅ | — | — | — |
 
@@ -775,10 +775,10 @@
 | gitmem | — | — | — | — | — |
 | Midas | 73.0 | 92.0 | — | 30–40% | ✅ |
 | mnemos | — | — | — | — | ✅ |
-| VIR | — | — | — | — | — |
 | Engram Alpha | — | — | — | — | — |
-| fidelis | — | 83.2 (R@1) | — | — | ✅ |
 | Fullerenes | — | — | — | 64% | ✅ |
+| VIR | — | — | — | — | — |
+| fidelis | — | 83.2 (R@1) | — | — | ✅ |
 | Noosphere | — | — | — | — | — |
 | Kage | — | 96.17 (R@5) | — | — | ✅ |
 | Continuity v2 | — | — | — | — | — |
@@ -794,12 +794,12 @@
 | MoltBrain | — | — | — | — | — |
 | YourMemory | 59.0 | 89.4 | — | — | ✅ |
 | Jumbo | — | — | — | — | — |
-| AIPass | — | — | — | — | — |
 | icarus | — | — | — | — | — |
 | MemLayer | — | — | — | — | — |
-| shodh-memory | — | — | — | — | — |
 | Memory Palace | — | — | — | — | ✅ |
 | Statewave | 0.905 | 0.967 | — | — | ✅ |
+| AIPass | — | — | — | — | — |
+| shodh-memory | — | — | — | — | — |
 | memorix | — | — | — | — | — |
 | TeleMem | — | — | — | — | — |
 | Octopoda-OS | — | — | — | — | — |
@@ -807,19 +807,19 @@
 | MemoMind | — | — | — | — | — |
 | memoir | — | — | — | — | — |
 | vestige | — | — | — | — | ✅ |
-| Memora | — | — | — | — | — |
 | second-brain | — | — | — | — | — |
+| Memora | — | — | — | — | — |
 | stash | — | — | — | — | — |
-| context-infra | — | — | — | — | — |
 | Wax | — | — | — | — | — |
+| context-infra | — | — | — | — | — |
 | deja-vu | h@1=0.70 | h@1=0.85 | — | ~200× vs grep | ✅ |
-| token-savior | — | — | — | -77% | — |
-| LightMem | — | — | — | — | ✅ |
 | mem9 | 58.84 | — | — | — | ✅ |
+| LightMem | — | — | — | — | ✅ |
+| token-savior | — | — | — | -77% | — |
 | nocturne | — | — | — | — | — |
 | LangMem | — | — | — | — | — |
-| opencode-mem | — | — | — | — | — |
 | mcp-memory-service | — | 86.0 (sess) / 80.4 (turn) | — | — | ✅ |
+| opencode-mem | — | — | — | — | — |
 | memanto | 87.1 | 89.8 | — | — | ✅ |
 | memsearch | — | — | — | — | ✅ |
 | MemMachine | — | — | — | — | ✅ |
@@ -829,27 +829,27 @@
 | memory-lancedb-pro | — | — | — | — | — |
 | OpenMemory | — | — | — | — | — |
 | m_flow | 81.8 | 89.0 | — | — | ✅ |
-| obsidian-mind | — | — | — | — | — |
 | ByteRover | 96.1 | 92.8 | — | — | ✅ |
-| engram | — | — | — | — | — |
+| obsidian-mind | — | — | — | — | — |
 | Honcho | — | — | — | — | — |
-| ai-memory | — | — | — | — | — |
+| engram | — | — | — | — | — |
 | MemOS | 75.80 | +40.43 (rel.) | +40.75 (rel.) | 35.24% | ✅ |
 | EverOS | 93.05 | 83.00 | — | — | ✅ |
 | memU | 92.09 | — | — | — | ✅ |
+| ai-memory | — | — | — | — | — |
 | Memvid | — | — | — | — | ✅ |
 | Memori | 81.95 | — | — | 95% fewer | ✅ |
 | Letta | — | — | — | — | ✅ |
 | TencentDB-AM | — | — | 76.0 | 61% | — |
 | agentmemory | — | 95.2 | — | 92% fewer | ✅ |
-| gbrain | — | — | — | — | — |
 | Supermemory | — | 81.6 | — | — | — |
-| Cognee | — | — | — | — | — |
 | Graphiti | — | — | — | — | — |
+| Cognee | — | — | — | — | — |
+| gbrain | — | — | — | — | — |
 | OpenViking | 82.1 | — | — | 91% | ✅ |
-| hindsight | — | 91.4 | — | — | ✅ |
 | Nanobot | — | — | — | — | — |
 | MemPalace | 88.9 | 96.6 | — | — | ✅ |
+| hindsight | — | 91.4 | — | — | ✅ |
 | Mem0 | 91.6 | 94.8 | — | — | ✅ |
 | claude-mem | — | — | — | — | — |
 
