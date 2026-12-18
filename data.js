@@ -601,13 +601,13 @@ const SYSTEMS = [
   },
   {
     id: "fidelis", name: "fidelis", url: "https://github.com/hermes-labs-ai/fidelis", evidence: "https://github.com/carsteneu/ai-memory-comparison/blob/main/evidence/fidelis.md",
-    description: "Non-LLM agent memory, BM25 + rerank, 83.2% R@1 on LongMemEval-S, depends on mem0", stars: 26, language: "Python", license: "MIT", singleBinary: false, created: "2026-03",
+    description: "Non-LLM agent memory, BM25 + rerank, 83.2% R@1 on LongMemEval-S, depends on mem0", stars: 26, language: "Python", license: "Apache-2.0", singleBinary: false, created: "2026-03",
     deployment: "MCP server + hooks", storage: "BM25+ChromaDB", integration: "MCP + hooks", proxy: false, webUi: false, offline: true, multiAgent: false, llmFlex: 1, cacheOpt: false, proceduralMemory: false, sandboxedExec: false, scheduledExec: false, privacy: true, export: false, setup: "pip install", pricing: "free",
     unit: "Verbatim passage", entities: false, actions: false, keywords: false, anticipatedQueries: false, triggerRules: false, domainTag: false, taskType: false, context: false, source: false, originTrust: false, emotional: false, conflict: false, layeredMemory: false, timeTravel: false, schemaFields: 3,
     fulltext: true, semantic: true, hybrid: false, deep: false, codeGraph: false, docsSearch: false, factQuery: false, timeline: false, searchModes: 2, dataSources: 1,
     decay: false, supersede: false, contradiction: false, quarantine: false, autoResolve: false, trustModel: false, explicitForget: false,
     autoExtract: false, contentPreproc: false, dedup: false, qualityRefine: false, narrative: false, clustering: false, recurrence: false, persona: false,
-    p_claude: true, p_codex: false, p_opencode: false, p_gemini: false, p_copilot: false, p_cursor: false, p_windsurf: false, p_openclaw: false, p_hermes: false, p_pi: false, p_antigravity: false,
+    p_claude: true, p_codex: true, p_opencode: false, p_gemini: true, p_copilot: true, p_cursor: true, p_windsurf: false, p_openclaw: true, p_hermes: false, p_pi: false, p_antigravity: false,
     b_locomo: "—", b_longmemeval: "83.2 (R@1)", b_personamem: "—", b_token: "—", b_methodology: true,
   },
   {

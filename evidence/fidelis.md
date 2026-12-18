@@ -14,6 +14,19 @@
 
 ---
 
+> **Update 2026-12-18 — v0.2.0/v0.3.0 platform + license refresh (supersedes the platform rows and the licence line of the 2026-05-28 audit below):**
+>
+> The audit below documents **v0.0.9** (2026-05-28). Since then:
+>
+> - **Codex ✅** — v0.2.0: `fidelis mcp install --client codex` registers the server natively via `codex mcp add fidelis -- …` ([`src/fidelis/mcp_cmd.py:123-168`](https://github.com/hermes-labs-ai/fidelis/blob/df44890c548c113d158d1daf46425fc32af77cf3/src/fidelis/mcp_cmd.py#L123-L168), [`README.md:62-95`](https://github.com/hermes-labs-ai/fidelis/blob/df44890c548c113d158d1daf46425fc32af77cf3/README.md#L62-L95)); still documented on `main` for v0.3.0 (`fidelis mcp status --client codex`).
+> - **Copilot CLI ✅ / Gemini CLI ✅ / OpenClaw ✅** — same CLI in v0.2.0: `--client choices=("claude","codex","copilot","gemini","openclaw")` ([`src/fidelis/cli.py:322`](https://github.com/hermes-labs-ai/fidelis/blob/df44890c548c113d158d1daf46425fc32af77cf3/src/fidelis/cli.py#L322)).
+> - **Cursor ✅** — added in v0.3.0 / `main`: `--client choices=(… "cursor" …)` ([`src/fidelis/cli.py:871`](https://github.com/hermes-labs-ai/fidelis/blob/main/src/fidelis/cli.py#L871)); `MCP_CLIENTS = ("claude", "codex", "cursor", "copilot", "gemini", "openclaw")` ([`src/fidelis/mcp_cmd.py:1400`](https://github.com/hermes-labs-ai/fidelis/blob/main/src/fidelis/mcp_cmd.py#L1400)).
+> - **License: Apache-2.0** (was MIT at v0.0.9) — adopted 2026-09-24: `LICENSE` and `pyproject.toml` (`license = "Apache-2.0"`), commit [`4113da4`](https://github.com/hermes-labs-ai/fidelis/commit/4113da4) "chore: adopt Apache-2.0 across license metadata (#69)".
+>
+> The 2026-05-28 audit below is retained as the v0.0.9 historical snapshot.
+
+---
+
 ## Claim-by-Claim Audit
 
 ### Infrastructure & Core

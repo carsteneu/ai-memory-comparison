@@ -26,7 +26,7 @@
 | [Engram Alpha](https://github.com/techtheist/engram) | 18 | Rust | MIT | 2026-07-03 | Typed graph memory for coding agents — 8 node types, 7 edge types, SQLite+vec+FTS5, IDE plugins, browser UI |
 | [Fullerenes](https://github.com/codebreaker77/Fullerenes) | 23 | TypeScript | MIT | 2026-04-25 | Zero-LLM Tree-sitter code graph, blast radius analysis, 64% SWE-bench token reduction |
 | [VIR](https://github.com/djolex999/vir) | 24 | TypeScript | MIT | 2026-04 | Obsidian-native LLM Wiki: retroactive Claude Code session distillation, MCP+CLI daemon, confidence-scored markdown notes |
-| [fidelis](https://github.com/hermes-labs-ai/fidelis) | 26 | Python | MIT | 2026-03 | Non-LLM agent memory, BM25 + rerank, 83.2% R@1 on LongMemEval-S, depends on mem0 |
+| [fidelis](https://github.com/hermes-labs-ai/fidelis) | 26 | Python | Apache-2.0 | 2026-03 | Non-LLM agent memory, BM25 + rerank, 83.2% R@1 on LongMemEval-S, depends on mem0 |
 | [Noosphere](https://github.com/SweetSophia/noosphere) | 26 | TypeScript | Apache-2.0 | 2026-04-11 | Universal wiki + memory layer, multi-provider recall orchestration, conflict resolution, promotion pipeline, Obsidian sync |
 | [Kage](https://github.com/kage-core/Kage) | 32 | TypeScript | GPL-3.0-only | 2026-05 | Verified memory for coding agents — every memory is checked against the code it cites |
 | [Continuity v2](https://github.com/Haustorium12/continuity-v2) | 35 | Python | MIT | 2026-04 | SSE proxy for Claude Code, FTS5+ANN search, compaction hooks, thread recall via BFS graph |
@@ -121,7 +121,7 @@
 | Engram Alpha | 18 | Rust | MIT | ✅ | 2026-07-03 | 53% |
 | Fullerenes | 23 | TypeScript | MIT | — | 2026-04-25 | 15% |
 | VIR | 24 | TypeScript | MIT | — | 2026-04 | 35% |
-| fidelis | 26 | Python | MIT | — | 2026-03 | 10% |
+| fidelis | 26 | Python | Apache-2.0 | — | 2026-03 | 18% |
 | Noosphere | 26 | TypeScript | Apache-2.0 | — | 2026-04-11 | 48% |
 | Kage | 32 | TypeScript | GPL-3.0-only | — | 2026-05 | 67% |
 | Continuity v2 | 35 | Python | MIT | — | 2026-04 | 13% |
@@ -691,7 +691,7 @@
 | Engram Alpha | ✅ | ✅ | ✅ | ✅ | — | ✅ | ✅ | — | — | — | ✅ |
 | Fullerenes | ✅ | ✅ | — | — | — | ✅ | — | — | — | — | — |
 | VIR | ✅ | — | — | — | — | — | — | — | — | — | — |
-| fidelis | ✅ | — | — | — | — | — | — | — | — | — | — |
+| fidelis | ✅ | ✅ | — | ✅ | ✅ | ✅ | — | ✅ | — | — | — |
 | Noosphere | — | ✅ | ✅ | — | — | — | — | ✅ | ✅ | — | — |
 | Kage | ✅ | ✅ | ✅ | ✅ | — | ✅ | ✅ | — | — | — | — |
 | Continuity v2 | ✅ | — | — | — | — | — | — | — | — | — | — |
